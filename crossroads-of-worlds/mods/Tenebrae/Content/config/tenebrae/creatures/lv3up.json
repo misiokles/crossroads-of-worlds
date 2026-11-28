@@ -1,24 +1,20 @@
 {
-	"tenlv3up":
-	{
-		"name" :
-		{
+	"tenlv3up" : {
+		"name" : {
 			"plural" : "Alpha Dragons",
 			"singular" : "Alpha Dragon"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 25,
-			 "min" : 10
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 10
 		},
 		"faction" : "tenebrae",
 		"level" : 3,
 		"attack" : 9,
 		"defense" : 9,
-		"damage" :
-		{
-			 "min" : 3,
-			 "max" : 6
+		"damage" : {
+			"min" : 3,
+			"max" : 6
 		},
 		"growth" : 7,
 		"hitPoints" : 25,
@@ -26,55 +22,41 @@
 		"fightValue" : 333,
 		"horde" : 3,
 		"aiValue" : 360,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 240
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "tenebrae/creatures/battle/lv3up.def",
 			"map" : "tenebrae/creatures/map/lv3upmap.def",
 			"iconSmall" : "tenebrae/creatures/iconsSmall/lv3ups.bmp",
 			"iconLarge" : "tenebrae/creatures/iconsBig/lv3upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			}
 		},
-		"sound" :
-		{
-			"attack": "GRIFATTK.wav",
-			"defend": "GRIFDFND.wav",
-			"killed": "GRIFKILL.wav",
-			"move": "GRIFMOVE.wav",
-			"wince": "GRIFWNCE.wav"
-                },
-		"abilities":
-		{
-			"dragon" :
-			{
+		"sound" : {
+			"attack" : "GRIFATTK.wav",
+			"defend" : "GRIFDFND.wav",
+			"killed" : "GRIFKILL.wav",
+			"move" : "GRIFMOVE.wav",
+			"wince" : "GRIFWNCE.wav"
+		},
+		"abilities" : {
+			"dragon" : {
 				"type" : "DRAGON_NATURE"
 			},
-			"strikeAndReturn" : 
-			{
+			"strikeAndReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"
 			},
-			"unlimitedRetaliation" :
-			{
+			"unlimitedRetaliation" : {
 				"type" : "UNLIMITED_RETALIATIONS"
 			},
-		       "flying" :
-			{
+			"flying" : {
 				"type" : "FLYING"
-			
 			}
 		}
 	}
 }
-
-
-
-

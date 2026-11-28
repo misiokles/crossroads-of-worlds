@@ -1,32 +1,44 @@
 {
-	"quzole" :
-	{
+	"quzole" : {
 		"class" : "opRegent",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "outpost/heroes/zole/spec-small.bmp",
 			"specialtyLarge" : "outpost/heroes/zole/spec-large.bmp",
 			"large" : "outpost/heroes/zole/portrait-large.bmp",
 			"small" : "outpost/heroes/zole/portrait-small.bmp"
 		},
-             "army" :
-		[
-			{ "creature" : "qulv1", "min" : 9, "max" : 15 },
-			{ "creature" : "qulv2", "min" :  6, "max" :  9 },
-			{ "creature" : "qulv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "qulv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "qulv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "qulv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "offence", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Zole",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Offence}\r\n\r\nReceives a 5% per level bonus to Offence skill.",
 				"tooltip" : "Secondary Skill Bonus: Offence",
 				"name" : "Offence"

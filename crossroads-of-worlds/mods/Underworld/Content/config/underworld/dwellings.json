@@ -3,92 +3,154 @@
 		"types" : {
 			"unSpearmanOutpost" : {
 				"name" : "Spearman Outpost",
-				"creatures" : [[ "unSpearman" ]],
+				"creatures" : [
+					[
+						"unSpearman"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-1.def",
-						"mask" : [ "VVV", "VVV", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				}
 			},
 			"unCrossbowmanOutpost" : {
 				"name" : "Crossbowman Outpost",
-				"creatures" : [[ "unCrossbowman" ]],
+				"creatures" : [
+					[
+						"unCrossbowman"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-2.def",
-						"mask" : [ "VVV", "VBV", "VAB" ]
-
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"unScorpohandOutpost" : {
 				"name" : "Scorpohand Outpost",
-				"creatures" : [[ "unScorpohand1" ]],
+				"creatures" : [
+					[
+						"unScorpohand1"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-3.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"unMedusasCrusaderOutpost" : {
 				"name" : "Medusas Crusader Outpost",
-				"creatures" : [[ "unMedusasCrusader" ]],
+				"creatures" : [
+					[
+						"unMedusasCrusader"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-4.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
-
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"unMonkOutpost" : {
 				"name" : "Monk Outpost",
-				"creatures" : [[ "unEnoch" ]],
+				"creatures" : [
+					[
+						"unEnoch"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-5.def",
-						"mask" : [ "VV", "VV", "VVVV", "VVV", "BA" ]
+						"mask" : [
+							"VV",
+							"VV",
+							"VVVV",
+							"VVV",
+							"BA"
+						]
 					}
 				}
 			},
 			"unCavalierOutpost" : {
 				"name" : "Cavalier Outpost",
-				"creatures" : [[ "unCavalry" ]],
+				"creatures" : [
+					[
+						"unCavalry"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-6.def",
-						"mask" : [ "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"unCaveDragons" : {
 				"name" : "Cave of Dragons",
-				"creatures" : [[ "unDragon1" ]],
+				"creatures" : [
+					[
+						"unDragon1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-7.def",
-						"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"unSnipersOutpost" : {
 				"name" : "Snipers Outpost",
-				"creatures" : [[ "unlv4sn" ]],
+				"creatures" : [
+					[
+						"unlv4sn"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "underworld/creatures/dwellings/dwellings-8.def",
-						"mask" : [ "VVV", "VBB", "VBA" ]
-					
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
 					}
 				}
 			}
-		}		
+		}
 	}
 }

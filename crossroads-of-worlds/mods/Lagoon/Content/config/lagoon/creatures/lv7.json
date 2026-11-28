@@ -1,36 +1,36 @@
 {
-	"lalv7":
-	{
-		"name" :
-		{
+	"lalv7" : {
+		"name" : {
 			"plural" : "Dragonfishes",
 			"singular" : "Dragonfish"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 8,
-			 "min" : 3
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
 		"faction" : "lagoon",
-                "upgrades": ["lalv7up"],
+		"upgrades" : [
+			"lalv7up"
+		],
 		"aiValue" : 4000,
 		"attack" : 20,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 2500,
 			"crystal" : 1
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 45,
 			"min" : 20
 		},
 		"defense" : 20,
 		"fightValue" : 4635,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "lagoon/creatures/battle/lv7.def",
-			"animationTime" : { "attack" : 0.6, "idle" : 4, "walk" : 1.5 },
+			"animationTime" : {
+				"attack" : 0.6,
+				"idle" : 4,
+				"walk" : 1.5
+			},
 			"map" : "lagoon/creatures/map/lv7map.def",
 			"iconSmall" : "lagoon/creatures/iconsSmall/lv7Small.bmp",
 			"iconLarge" : "lagoon/creatures/iconsBig/lv7Large.bmp",
@@ -40,35 +40,39 @@
 		"growth" : 1,
 		"hitPoints" : 200,
 		"level" : 7,
-		"sound" :
-		{
-		    "attack" : "lagoon/DRAatak",
+		"sound" : {
+			"attack" : "lagoon/DRAatak",
 			"defend" : "lagoon/DRAdefend",
 			"killed" : "lagoon/DRAkill",
 			"move" : "lagoon/DRAmove",
 			"wince" : "lagoon/DRAwnce"
-                     
 		},
 		"speed" : 10,
-	"abilities" : {
-			"dragonNature" : { "type" : "DRAGON_NATURE" },
-			"canFly" :
-			{
+		"abilities" : {
+			"dragonNature" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"canFly" : {
 				"type" : "FLYING"
 			},
-			"waterImmunity" :
-			{
+			"waterImmunity" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "water",
 				"val" : 100
 			},
-			"fear" :
-			{
+			"fear" : {
 				"type" : "FEARFUL",
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]}
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				]
+			}
 		}
 	}
 }

@@ -1,35 +1,33 @@
 {
-	"qulv7up":
-	{
-		"name" :
-		{
+	"qulv7up" : {
+		"name" : {
 			"plural" : "Ancient Gorynyches",
 			"singular" : "Ancient Gorynych"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 8,
-			 "min" : 3
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
 		"faction" : "outpost",
 		"aiValue" : 4000,
 		"attack" : 23,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 4000,
 			"crystal" : 2
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 50,
 			"min" : 30
 		},
 		"defense" : 24,
 		"fightValue" : 4635,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "outpost/creatures/battle/lv7up.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "outpost/creatures/map/lv7Upmap.def",
 			"iconSmall" : "outpost/creatures/iconsSmall/lv7upSmall.bmp",
 			"iconLarge" : "outpost/creatures/iconsBig/lv7upLarge.bmp",
@@ -39,53 +37,49 @@
 		"growth" : 1,
 		"hitPoints" : 250,
 		"level" : 7,
-		"sound" :
-		{
-			"attack": "outpost/GORYATTK.wav",
-             "defend": "outpost/GORYDFND.wav",
-             "killed": "outpost/GORYKILL.wav",
-              "move": "outpost/GORYMOVE.wav",
-             "wince": "outpost/GORYWNCE.wav"
-                     
+		"sound" : {
+			"attack" : "outpost/GORYATTK.wav",
+			"defend" : "outpost/GORYDFND.wav",
+			"killed" : "outpost/GORYKILL.wav",
+			"move" : "outpost/GORYMOVE.wav",
+			"wince" : "outpost/GORYWNCE.wav"
 		},
 		"speed" : 13,
-		"abilities":
-		{
-			"unlimitedRetaliation" :
-			{
+		"abilities" : {
+			"unlimitedRetaliation" : {
 				"type" : "UNLIMITED_RETALIATIONS"
 			},
-			"attackAll": 
-			{
-				 "type": "ATTACKS_ALL_ADJACENT"
+			"attackAll" : {
+				"type" : "ATTACKS_ALL_ADJACENT"
 			},
-			"canFly" : 
-			{
+			"canFly" : {
 				"type" : "FLYING"
 			},
-		       "dragon": 
-                        {
-                        "type": "DRAGON_NATURE"
-                        },
-		       "fearless" :
-			{
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
+			},
+			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
-				"val" : 0},
+				"val" : 0
+			},
 
-			"noRetaliation" : 
-			{
+			"noRetaliation" : {
 				"type" : "BLOCKS_RETALIATION"
 			},
-			"fear" :
-			{
+			"fear" : {
 				"type" : "FEARFUL",
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]}
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				]
+			}
 		}
 	}
 }
-
-

@@ -1,24 +1,20 @@
 {
-	"itlv5up":
-	{
-		"name" :
-		{
+	"itlv5up" : {
+		"name" : {
 			"plural" : "Adherents",
 			"singular" : "Adherent"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 10,
 			"min" : 5
 		},
 		"faction" : "imperium",
-                "level" : 5,
+		"level" : 5,
 		"attack" : 12,
 		"defense" : 10,
-		"damage" :
-		{
-			 "min" : 10,
-			 "max" : 12
+		"damage" : {
+			"min" : 10,
+			"max" : 12
 		},
 		"growth" : 3,
 		"hitPoints" : 30,
@@ -26,29 +22,24 @@
 		"shots" : 24,
 		"fightValue" : 1064,
 		"aiValue" : 1185,
-		"cost" :
-		{
-			"gold" : 450,
+		"cost" : {
+			"gold" : 450
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "imperium/creatures/battle/lv5up.def",
 			"map" : "imperium/creatures/map/lv5up.def",
 			"iconSmall" : "imperium/creatures/iconsSmall/lv5up.bmp",
 			"iconLarge" : "imperium/creatures/iconsBig/lv5up.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRGOGX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -56,50 +47,55 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "GOGGATTK.wav",
-			"defend": "GOGGDFND.wav",
-			"killed": "GOGGKILL.wav",
-			"move": "HARPMOVE.wav",
-                        "shoot": "GOGGSHOT.wav",
-			"wince": "GOGGWNCE.wav"
-         },
-				"abilities":
-		{
-			"fireball" :
-			{
+		},
+		"sound" : {
+			"attack" : "GOGGATTK.wav",
+			"defend" : "GOGGDFND.wav",
+			"killed" : "GOGGKILL.wav",
+			"move" : "HARPMOVE.wav",
+			"shoot" : "GOGGSHOT.wav",
+			"wince" : "GOGGWNCE.wav"
+		},
+		"abilities" : {
+			"fireball" : {
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.fireball"
 			},
-		   "canShoot" :
-			{
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
-                        },
-		   "immuneToFire" :
-			{
+			},
+			"immuneToFire" : {
 				"type" : "SPELL_SCHOOL_IMMUNITY",
 				"subtype" : "fire"
 			},
-			"frostRingVulnerablity" :
-			{
+			"frostRingVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.frostRing",
 				"val" : 100
 			},
-			"iceBoltVulnerablity" :
-			{
+			"iceBoltVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.iceBolt",
 				"val" : 100
 			}
-		}	
+		}
 	}
 }

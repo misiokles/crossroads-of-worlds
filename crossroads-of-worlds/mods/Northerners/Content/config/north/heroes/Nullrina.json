@@ -1,42 +1,48 @@
 {
-	"nullrina" :
-	{
+	"nullrina" : {
 		"class" : "ntMentor",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "north/heroes/nullrina/spec-small.bmp",
 			"specialtyLarge" : "north/heroes/nullrina/spec-large.bmp",
 			"large" : "north/heroes/nullrina/portrait-large.bmp",
 			"small" : "north/heroes/nullrina/portrait-small.bmp"
 		},
-        "army" :
-		[
-			{ "creature" : "ntlv1", "min" : 10, "max" : 15 },
-			{ "creature" : "ntlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "ntlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "ntlv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ntlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "ntlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "scouting", "level": "advanced" }
+		"skills" : [
+			{
+				"skill" : "scouting",
+				"level" : "advanced"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Nullrina",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Scouting}\r\n\r\nReceives a 5% per level bonus to Scouting skill.",
 				"tooltip" : "Secondary Skill Bonus: Scouting",
 				"name" : "Scouting"
 			}
 		},
-		"spellbook" :
-		[
-					
-        ],
-		"specialty": {
-			"bonuses": {
+		"spellbook" : [],
+		"specialty" : {
+			"bonuses" : {
 				"scouting" : {
 					"targetSourceType" : "SECONDARY_SKILL",
 					"type" : "SIGHT_RADIUS",

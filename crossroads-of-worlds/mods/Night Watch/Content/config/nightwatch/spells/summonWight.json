@@ -1,78 +1,70 @@
 {
-	"summonWight":
-	{
-		"type": "combat",
-		"name": "Wight",
-		"school":
-		{
-			"air": false,
-			"earth": true,
-			"fire": false,
-			"water": false
+	"summonWight" : {
+		"type" : "combat",
+		"name" : "Wight",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 3,
-		"power": 10,
-		"defaultGainChance": 4, 
-		"gainChance":
-		{
-			"necropolis": 12
+		"level" : 3,
+		"power" : 10,
+		"defaultGainChance" : 4,
+		"gainChance" : {
+			"necropolis" : 12
 		},
-		"flags" : 
-		{
-			"indifferent": true
-        }, 
-		"graphics":
-		{
-			"iconBook":   "nightwatch/spells/wight_iconBook",
-			"iconScroll": "nightwatch/spells/wight_iconScroll",
-			"iconScenarioBonus": "nightwatch/spells/wight_iconScenario",
-			"iconEffect": "nightwatch/spells/wight_iconEffect"
+		"flags" : {
+			"indifferent" : true
 		},
-		"animation":
-		{
-			"cast": ["AnotherSummon/C12SPF0.def"]
+		"graphics" : {
+			"iconBook" : "nightwatch/spells/wight_iconBook",
+			"iconScroll" : "nightwatch/spells/wight_iconScroll",
+			"iconScenarioBonus" : "nightwatch/spells/wight_iconScenario",
+			"iconEffect" : "nightwatch/spells/wight_iconEffect"
 		},
-		"sounds":
-		{
-			"cast": "SUMNELM"
+		"animation" : {
+			"cast" : [
+				"AnotherSummon/C12SPF0.def"
+			]
 		},
-		"targetType": "NO_TARGET",
-		"levels": {
-			"base" : 
-			{
-				"description": "{Summon Wight}\r\n\r\nAllows you to summon Wights. Once cast, any other creature can be summoned.",
-				"range": "X",
-				"cost": 15,
-				"aiValue": 10,
-				"targetModifier":{"smart":true},
-				"battleEffects":{
-					"summon":{
-						"exclusive":false,
-						"id":"wight",
-						"permanent":false,
+		"sounds" : {
+			"cast" : "SUMNELM"
+		},
+		"targetType" : "NO_TARGET",
+		"levels" : {
+			"base" : {
+				"description" : "{Summon Wight}\r\n\r\nAllows you to summon Wights. Once cast, any other creature can be summoned.",
+				"range" : "X",
+				"cost" : 15,
+				"aiValue" : 10,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"summon" : {
+						"exclusive" : false,
+						"id" : "wight",
+						"permanent" : false,
 						"summonByHealth" : false,
-						"type":"core:summon"
+						"type" : "core:summon"
 					}
 				}
 			},
-			"none":
-			{
-				"power": 3
+			"none" : {
+				"power" : 3
 			},
-			"basic":
-			{
-				"power": 4,
+			"basic" : {
+				"power" : 4,
 				"cost" : 15
 			},
-			"advanced":
-			{
-				"power": 5,
-				"cost": 12
+			"advanced" : {
+				"power" : 5,
+				"cost" : 12
 			},
-			"expert":
-			{
-				"power": 6,
-				"cost": 9
+			"expert" : {
+				"power" : 6,
+				"cost" : 9
 			}
 		}
 	}

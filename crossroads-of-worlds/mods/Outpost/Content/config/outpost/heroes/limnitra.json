@@ -1,32 +1,44 @@
 {
-	"qulimnitra" :
-	{
+	"qulimnitra" : {
 		"class" : "opRegent",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "outpost/heroes/limnitra/spec-small.bmp",
 			"specialtyLarge" : "outpost/heroes/limnitra/spec-large.bmp",
 			"large" : "outpost/heroes/limnitra/portrait-large.bmp",
 			"small" : "outpost/heroes/limnitra/portrait-small.bmp"
 		},
-               "army" :
-		[
-			{ "creature" : "qulv1", "min" : 9, "max" : 15 },
-			{ "creature" : "qulv2", "min" :  6, "max" :  9 },
-			{ "creature" : "qulv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "qulv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "qulv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "qulv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "archery", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "archery",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Limnitra",
 			"biography" : "",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "{Archery}\r\n\r\nReceives a 5% per level bonus to luck skill.",
 				"tooltip" : "Secondary Skill Bonus: Archery",
 				"name" : "Archery"
@@ -41,7 +53,7 @@
 					"val" : 5,
 					"valueType" : "PERCENT_TO_TARGET_TYPE",
 					"targetSourceType" : "SECONDARY_SKILL"
-					}
+				}
 			}
 		}
 	}

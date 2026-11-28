@@ -1,33 +1,45 @@
 {
-	"findayet" :
-	{
+	"findayet" : {
 		"class" : "unPrelate",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "underworld/heroes/findayet/spec-small.bmp",
 			"specialtyLarge" : "underworld/heroes/findayet/spec-large.bmp",
 			"large" : "underworld/heroes/findayet/portrait-large.bmp",
 			"small" : "underworld/heroes/findayet/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "unSpearman", "min" : 10, "max" : 15 },
-			{ "creature" : "unCrossbowman", "min" :  6, "max" :  9 },
-			{ "creature" : "unScorpohand1", "min" :  4, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "unSpearman",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "unCrossbowman",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "unScorpohand1",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-        "skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "luck", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "luck",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Findayet",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{luck}\r\n\r\nReceives a 5% per level bonus to luck skill.",
 				"tooltip" : "Secondary Skill Bonus: luck",
 				"name" : "luck"
@@ -42,9 +54,8 @@
 					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 5,
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
-					}
+				}
 			}
 		}
 	}
 }
-

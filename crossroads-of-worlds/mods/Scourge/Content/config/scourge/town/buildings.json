@@ -1,28 +1,20 @@
 {
-	"scourge" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"scourge" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -65,15 +53,13 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 5",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -82,197 +68,184 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild4"
-				},	
-				"tavern" :
-				{
+				},
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 10,
 						"ore" : 10
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "allOf",["tavern"] ],
+
+					"requires" : [
+						"allOf",
+						[
+							"tavern"
+						]
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : ["castle"] ,
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
 					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"marketModes" : ["resource-resource", "resource-player"],
-					"cost" :
-					{
+					"marketModes" : [
+						"resource-resource",
+						"resource-player"
+					],
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"name" : "Resource Silo",
 					"description" : "The Resource Silo provides you with an additional +1 mercury each day.",
-					"produce": { "mercury": 1 },
-					"cost" :
-					{
+					"produce" : {
+						"mercury" : 1
+					},
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"requires" : ["marketplace"],
-					
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Plague Crossbows.",
 					"name" : "Blacksmith",
 					"warMachine" : "reBoltCannon",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "The Wolf Bastion increases Wolves production by 3 per week.",
 					"name" : "Wolf Bastion",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					
-					"upgrades" : "dwellingLvl3"	
+
+					"upgrades" : "dwellingLvl3"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "The Wolf Bastion increases Fierce Wolves production by 3 per week.",
 					"name" : "Wolf Bastion",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : ["horde1"],
-					
+					"requires" : [
+						"horde1"
+					],
+
 					"upgrades" : "dwellingUpLvl3",
 					"mode" : "auto"
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "Shipyard",
-					"description" : "The Shipyard allows you to purchase ships.",
-					
+					"description" : "The Shipyard allows you to purchase ships."
 				},
-				"special1" : 
-				{
+				"special1" : {
 					"description" : "With the Orb of Summoning, you can recruit creatures from an externally flagged dwelling.",
 					"name" : "Orb of Summoning",
-					"cost" : 
-					{
-                    	"ore" : 5,
+					"cost" : {
+						"ore" : 5,
 						"gold" : 2500
 					},
-					"type": "portalOfSummoning",
-					
+					"type" : "portalOfSummoning"
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "The Stables increase the power reserve until the end of the week of each hero visiting the city.",
 					"name" : "Stables",
-					"cost" :
-					{
-						"wood"    : 10,
+					"cost" : {
+						"wood" : 10,
 						"gold" : 2000
 					},
 					"configuration" : {
@@ -281,99 +254,115 @@
 							{
 								"message" : "@core.genrltxt.580",
 								"movePoints" : 400,
-								"bonuses" : [ { "type" : "MOVEMENT", "subtype" : "heroMovementLand",  "val" : 400, "stacking" : "stables", "valueType" : "ADDITIVE_VALUE", "duration" : "ONE_WEEK"} ]
+								"bonuses" : [
+									{
+										"type" : "MOVEMENT",
+										"subtype" : "heroMovementLand",
+										"val" : 400,
+										"stacking" : "stables",
+										"valueType" : "ADDITIVE_VALUE",
+										"duration" : "ONE_WEEK"
+									}
+								]
 							}
 						]
 					},
-					"requires" : ["dwellingLvl4"],
-					
+					"requires" : [
+						"dwellingLvl4"
+					]
 				},
-				"special3" : 
-				{
+				"special3" : {
 					"description" : "During siege, the Brotherhood of the Sword increases troop morale +2.",
 					"name" : "Brotherhood of the Sword",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					},
-                    "requires" : [ "tavern" ],
-                    "upgradeReplacesBonuses" : true,
-					"bonuses": [
+					"requires" : [
+						"tavern"
+					],
+					"upgradeReplacesBonuses" : true,
+					"bonuses" : [
 						{
-							"type": "MORALE",
-							"val": 2
+							"type" : "MORALE",
+							"val" : 2
 						}
 					],
-					
-					"upgrades" : "tavern"						
-				},		
-				"grail" :
-				{
-                    "description" : "The presence of the Altar of Mission  increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and increases the morale of all allied heroes by +2.",	
+
+					"upgrades" : "tavern"
+				},
+				"grail" : {
+					"description" : "The presence of the Altar of Mission  increases weekly creature generation by 50%, provides your kingdom with an additional 5000 gold each day, and increases the morale of all allied heroes by +2.",
 					"name" : "Altar of Mission ",
-					"produce": { "gold": 5000 },
-					
-					"bonuses": [ { "type": "MORALE", "val": 2, "propagator": "PLAYER" } ],
+					"produce" : {
+						"gold" : 5000
+					},
+
+					"bonuses" : [
+						{
+							"type" : "MORALE",
+							"val" : 2,
+							"propagator" : "PLAYER"
+						}
+					],
 					"mode" : "grail"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "The Guard House allows you to recruit Rookies.",
 					"name" : "Guard House",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 500,
 						"ore" : 10
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "The Archer's Tower allows you to recruit Shooters.",
 					"name" : "Archer's Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" :["dwellingLvl1"] ,
-					
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "The Wolf Tower allows you to recruit Wolves.",
 					"name" : "Wolf Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1500,
 						"ore" : 5
-
 					},
-					"requires" :["dwellingLvl4"],
-					
+					"requires" : [
+						"dwellingLvl4"
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "The Barracks allow you to recruit Spies.",
 					"name" : "Barracks",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5
 					},
-					"requires" : [ "allOf", ["blacksmith" ], [ "dwellingLvl1"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "The Dark Monastery allows you to recruite Adherents.",
 					"name" : "Dark Monastery",
-					
-					"cost" : 
-					{
+
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 5,
@@ -382,119 +371,122 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					"requires" : [ "allOf",["dwellingLvl4"], ["mageGuild1"], ["fort"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"mageGuild1"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "The Stablings allows you to recruite Knights.",
 					"name" : "Stablings",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 20
 					},
-					"requires" : [ "special2"],
-					
+					"requires" : [
+						"special2"
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "The Altar allows you to recruite Succubus Mistress.",
 					"name" : "Altar",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 7500,
 						"wood" : 10,
-						"ore"  : 10,
+						"ore" : 10,
 						"mercury" : 5
 					},
-					"requires" : [ "dwellingLvl5"],
-					
+					"requires" : [
+						"dwellingLvl5"
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "The Guard House allows you to recruite Sentinels.",
 					"name" : "Upg. Guard House",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUp2Lvl1" :
-				{
+				"dwellingUp2Lvl1" : {
 					"description" : "The Guard House allows you to recruite Guards.",
 					"name" : "Upg. Guard House",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
-						"ore"  : 5
+						"ore" : 5
 					},
-					
-					"requires" :   ["citadel"],
+
+					"requires" : [
+						"citadel"
+					],
 					"upgrades" : "dwellingUpLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "The Archer's Tower allows you to recruite Marksmans.",
 					"name" : "Upg. Archer's Tower",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5,
-						"wood" : 5,
+						"wood" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUp2Lvl2" :
-				{
+				"dwellingUp2Lvl2" : {
 					"description" : "The Archer's Tower allows you to recruite Crossbowmans.",
 					"name" : "Upg. Archer's Tower",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					
-					"requires" :  [ "allOf", ["dwellingUp2Lvl1"],["castle"] ],
+
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUp2Lvl1"
+						],
+						[
+							"castle"
+						]
+					],
 					"upgrades" : "dwellingUpLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "The Wolf Tower allows you to recruite Fierce Wolves.",
 					"name" : "Upg. Wolf Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-							
+
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "The Barracks allows you to recruite Assassins.",
 					"name" : "Upg. Barracks",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5,
 						"crystal" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-					
+				"dwellingUpLvl5" : {
 					"description" : "The Dark Monastery allows you to recruite Fanatics.",
 					"name" : "Upg. Dark Monastery",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 2,
 						"gold" : 1000,
 						"ore" : 2,
@@ -503,47 +495,41 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					
+
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "The Stablings allows you to recruite Fallen Knights.",
 					"name" : "Upg. Stablings",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
 					},
-					
+
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "The Altar allows you to recruite Succubus Seducers.",
 					"name" : "Upg. Altar",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 10000,
 						"ore" : 5,
 						"mercury" : 10,
 						"wood" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl7"
 				},
-				"dwellingUp2Lvl7" :
-				{
+				"dwellingUp2Lvl7" : {
 					"description" : "The Altar allows you to recruite Succubus Queens.",
 					"name" : "Upg. Altar",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 15000,
 						"ore" : 5,
 						"mercury" : 15,
 						"wood" : 5
 					},
-					
+
 					"upgrades" : "dwellingUpLvl7"
 				}
 			}

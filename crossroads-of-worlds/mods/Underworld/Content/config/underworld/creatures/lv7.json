@@ -1,93 +1,85 @@
 {
-	"unDragon1":
-	{
-		"name" :
-		{
+	"unDragon1" : {
+		"name" : {
 			"plural" : "Cave Dragons",
 			"singular" : "Cave Dragon"
 		},
 		"faction" : "underworld",
-		"upgrades": ["unDragon2"],
-		"advMapAmount" :
-		{
-			 "max" : 10,
-			 "min" : 4
+		"upgrades" : [
+			"unDragon2"
+		],
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
 		},
 		"level" : 7,
 		"attack" : 20,
-		"doubleWide" : true,		
+		"doubleWide" : true,
 		"defense" : 20,
-		"damage" :
-		{
-			 "min" : 40,
-			 "max" : 50
+		"damage" : {
+			"min" : 40,
+			"max" : 50
 		},
 		"growth" : 1,
 		"hitPoints" : 180,
 		"speed" : 11,
 		"fightValue" : 1133,
 		"aiValue" : 1260,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 2500,
 			"sulfur" : 1
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "underworld/creatures/battle/lv7.def",
 			"map" : "underworld/creatures/map/lv7map.def",
 			"iconSmall" : "underworld/creatures/iconsSmall/lv7s.bmp",
 			"iconLarge" : "underworld/creatures/iconsBig/lv7b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
-				 
 			}
 		},
-		"sound" :
-		{
-			"attack": "RDDRATTK.wav",
-			"defend": "RDDRDFND.wav",
-			"killed": "RDDRKILL.wav",
-			"move": "RDDRMOVE.wav",
-			"wince": "RDDRWNCE.wav"
+		"sound" : {
+			"attack" : "RDDRATTK.wav",
+			"defend" : "RDDRDFND.wav",
+			"killed" : "RDDRKILL.wav",
+			"move" : "RDDRMOVE.wav",
+			"wince" : "RDDRWNCE.wav"
 		},
-		"abilities":
-		{
-			"dragon" : 
-			{
+		"abilities" : {
+			"dragon" : {
 				"type" : "DRAGON_NATURE"
 			},
-		   "flying" :
-			{
+			"flying" : {
 				"type" : "FLYING"
 			},
-			"fireBreath" :
-			{
+			"fireBreath" : {
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"spellImmunity" :
-			{
+			"spellImmunity" : {
 				"type" : "LEVEL_SPELL_IMMUNITY",
 				"val" : 3
 			},
-			"fearless" :
-			{
+			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
-				"val" : 0},
-			"fear" :
-			{
+				"val" : 0
+			},
+			"fear" : {
 				"type" : "FEARFUL",
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]}
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				]
+			}
 		}
 	}
 }
-
-

@@ -1,36 +1,47 @@
 {
-	"lorthan" :
-	{
+	"lorthan" : {
 		"class" : "apPontiff",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "vanguard/heroes/lorthan/spec-small.bmp",
 			"specialtyLarge" : "vanguard/heroes/lorthan/spec-large.bmp",
 			"large" : "vanguard/heroes/lorthan/portrait-large.bmp",
 			"small" : "vanguard/heroes/lorthan/portrait-small.bmp"
 		},
-               "army" :
-		[
-			{ "creature" : "aplv1", "min" : 9, "max" : 15 },
-			{ "creature" : "aplv2", "min" :  6, "max" :  9 },
-			{ "creature" : "aplv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "aplv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "aplv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "aplv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "intelligence", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intelligence",
+				"level" : "basic"
+			}
 		],
-		"spellbook" :
-		[
-		       "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Lorthan",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "+350 Gold per day",
 				"tooltip" : "{Gold}\r\n\r\nIncreases kingdom's income by 350 gold per day.",
 				"name" : "+350 Gold"
@@ -47,4 +58,3 @@
 		}
 	}
 }
-

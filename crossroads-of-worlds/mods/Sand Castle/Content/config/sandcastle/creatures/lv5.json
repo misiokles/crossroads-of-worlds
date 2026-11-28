@@ -1,28 +1,23 @@
 {
-	"salv5":
-	{
-		"name" :
-		{
+	"salv5" : {
+		"name" : {
 			"plural" : "Adepts",
 			"singular" : "Adept"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 10,
 			"min" : 5
 		},
 		"faction" : "sandcastle",
-		"upgrades":
-		[
+		"upgrades" : [
 			"salv5up"
 		],
-                "level" : 5,
+		"level" : 5,
 		"attack" : 10,
 		"defense" : 10,
-		"damage" :
-		{
-			 "min" : 10,
-			 "max" : 12
+		"damage" : {
+			"min" : 10,
+			"max" : 12
 		},
 		"growth" : 3,
 		"hitPoints" : 40,
@@ -30,29 +25,24 @@
 		"shots" : 12,
 		"fightValue" : 924,
 		"aiValue" : 1009,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 450
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "sandcastle/creatures/battle/lv5.def",
 			"map" : "sandcastle/creatures/map/lv5map.def",
 			"iconSmall" : "sandcastle/creatures/iconsSmall/lv5s.bmp",
 			"iconLarge" : "sandcastle/creatures/iconsBig/lv5b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRZEAX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -60,30 +50,37 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
-         },
-		"abilities" :
-		{
-			
-		   "canShoot" :
-			{
+		},
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
-                        }
-		}	
+			}
+		}
 	}
 }
-

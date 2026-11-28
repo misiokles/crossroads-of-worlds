@@ -1,56 +1,48 @@
 {
-	"salv2":
-	{
-		"name" :
-		{
+	"salv2" : {
+		"name" : {
 			"plural" : "Archers",
 			"singular" : "Archer"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 25,
-			 "min" : 16
-
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 16
 		},
 		"faction" : "sandcastle",
-		"upgrades": ["salv2up"],
+		"upgrades" : [
+			"salv2up"
+		],
 		"level" : 2,
 		"attack" : 6,
 		"defense" : 3,
-		"damage" :
-		{
-			 "min" : 2,
-			 "max" : 3
+		"damage" : {
+			"min" : 2,
+			"max" : 3
 		},
 		"growth" : 9,
 		"hitPoints" : 10,
 		"speed" : 5,
 		"shots" : 24,
 		"fightValue" : 143,
-		"aiValue" :136,
-		"cost" :
-		{
+		"aiValue" : 136,
+		"cost" : {
 			"gold" : 100
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "sandcastle/creatures/battle/lv2.def",
 			"map" : "sandcastle/creatures/map/lv2map.def",
 			"iconSmall" : "sandcastle/creatures/iconsSmall/lv2s.bmp",
 			"iconLarge" : "sandcastle/creatures/iconsBig/lv2b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
-				"projectile": "sandcastle/creatures/projectile/PLCBOWX.DEF",
+			"missile" : {
+				"projectile" : "sandcastle/creatures/projectile/PLCBOWX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -58,45 +50,39 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "LCRSATTK.wav",
-			"defend": "LCRSDFND.wav",
-			"killed": "LCRSKILL.wav",
-			"move": "LCRSMOVE.wav",
-			"shoot": "LCRSSHOT.wav",
-			"wince": "LCRSWNCE.wav"
-         },
-		"abilities" :
-		{
-			
-		   "canShoot" :
-			{
+		},
+		"sound" : {
+			"attack" : "LCRSATTK.wav",
+			"defend" : "LCRSDFND.wav",
+			"killed" : "LCRSKILL.wav",
+			"move" : "LCRSMOVE.wav",
+			"shoot" : "LCRSSHOT.wav",
+			"wince" : "LCRSWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"extraAttack" :
-			{
-				"type": "ADDITIONAL_ATTACK",
+			"extraAttack" : {
+				"type" : "ADDITIONAL_ATTACK",
 				"val" : 1,
-				"effectRange": "ONLY_DISTANCE_FIGHT",
+				"effectRange" : "ONLY_DISTANCE_FIGHT"
 			}
-		}	
+		}
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-

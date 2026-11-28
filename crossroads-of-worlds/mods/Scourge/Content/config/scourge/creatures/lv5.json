@@ -1,28 +1,23 @@
 {
-	"relv5":
-	{
-		"name" :
-		{
+	"relv5" : {
+		"name" : {
 			"plural" : "Adherents",
 			"singular" : "Adherents"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 10,
 			"min" : 5
 		},
 		"faction" : "scourge",
-		"upgrades":
-		[
+		"upgrades" : [
 			"relv5up"
 		],
-                "level" : 5,
+		"level" : 5,
 		"attack" : 12,
 		"defense" : 7,
-		"damage" :
-		{
-			 "min" : 10,
-			 "max" : 12
+		"damage" : {
+			"min" : 10,
+			"max" : 12
 		},
 		"growth" : 3,
 		"hitPoints" : 30,
@@ -30,29 +25,24 @@
 		"shots" : 12,
 		"fightValue" : 924,
 		"aiValue" : 1009,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 400
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "scourge/creatures/battle/lv5.def",
 			"map" : "scourge/creatures/map/lv5map.def",
 			"iconSmall" : "scourge/creatures/iconsSmall/lv5s.bmp",
 			"iconLarge" : "scourge/creatures/iconsBig/lv5b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRGOGX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -60,33 +50,43 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "MONKATTK.wav",
-			"defend": "MONKDFND.wav",
-			"killed": "MONKKILL.wav",
-			"move": "MONKMOVE.wav",
-			"shoot": "MONKSHOT.wav",
-			"wince": "MONKWNCE.wav"
-                },
-		"abilities" :
-		{
-			 
-		   "canShoot" :
-			{
+		},
+		"sound" : {
+			"attack" : "MONKATTK.wav",
+			"defend" : "MONKDFND.wav",
+			"killed" : "MONKKILL.wav",
+			"move" : "MONKMOVE.wav",
+			"shoot" : "MONKSHOT.wav",
+			"wince" : "MONKWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-		"castDisease" : 
-			{
+			"castDisease" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.disease",
 				"val" : 25,
-				"addInfo" : [0,2]
+				"addInfo" : [
+					0,
+					2
+				]
 			}
-		}	
+		}
 	}
 }
-

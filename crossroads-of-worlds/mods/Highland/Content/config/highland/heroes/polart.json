@@ -1,23 +1,31 @@
 {
-	"polart" :
-	{
+	"polart" : {
 		"class" : "hiClansman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "highland/heroes/polart/spec-small.bmp",
 			"specialtyLarge" : "highland/heroes/polart/spec-large.bmp",
 			"large" : "highland/heroes/polart/portrait-large.bmp",
 			"small" : "highland/heroes/polart/portrait-small.bmp"
 		},
-         "army" :
-		[
-			{ "creature" : "hilv1", "min" : 9, "max" : 15 },
-			{ "creature" : "hilv2", "min" :  6, "max" :  9 },
-			{ "creature" : "hilv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "hilv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "hilv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hilv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -25,14 +33,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Polart",
 			"biography" : "undetermined.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Armorer}\r\n\r\nReceives a 5% per level bonus to Armorer skill.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"

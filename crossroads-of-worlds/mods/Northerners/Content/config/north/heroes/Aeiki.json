@@ -1,39 +1,50 @@
 {
-	"aeiki" :
-	{
+	"aeiki" : {
 		"class" : "ntMentor",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "north/heroes/aeiki/spec-small.png",
 			"specialtyLarge" : "north/heroes/aeiki/spec-large.png",
 			"large" : "north/heroes/aeiki/portrait-large.bmp",
 			"small" : "north/heroes/aeiki/portrait-small.bmp"
 		},
-        "army" :
-		[
-			{ "creature" : "ntlv1", "min" : 10, "max" : 15 },
-			{ "creature" : "ntlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "ntlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "ntlv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ntlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "ntlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "sorcery", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "sorcery",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Aeiki",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Sorcery}\r\n\r\nReceives a 5% per level bonus to Sorcery skill.",
 				"tooltip" : "Secondary Skill Bonus: Sorcery",
 				"name" : "Sorcery"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 		"specialty" : {
@@ -47,6 +58,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}				
+		}
 	}
 }

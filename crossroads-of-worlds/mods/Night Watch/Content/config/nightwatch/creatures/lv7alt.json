@@ -1,26 +1,22 @@
 {
-	"nwlv7alt":
-	{
-		"name" :
-		{
+	"nwlv7alt" : {
+		"name" : {
 			"plural" : "Archangel Deaths",
 			"singular" : "Archangel Death"
 		},
 		"faction" : "nightwatch",
 		"level" : 7,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 4500,
-			"sulfur": 2
+			"sulfur" : 2
 		},
 		"speed" : 14,
 		"hitPoints" : 200,
 		"attack" : 24,
 		"defense" : 24,
-		"damage" :
-		{
-			 "min" : 35,
-			 "max" : 50
+		"damage" : {
+			"min" : 35,
+			"max" : 50
 		},
 		"doubleWide" : false,
 		"hasDoubleWeek" : true,
@@ -28,8 +24,8 @@
 		"fightValue" : 6539,
 		"aiValue" : 7978,
 		"advMapAmount" : {
-			 "max" : 8,
-			 "min" : 3
+			"max" : 8,
+			"min" : 3
 		},
 		"abilities" : {
 			"fear" : {
@@ -37,42 +33,51 @@
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
-			"flies" :
-			{
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				]
+			},
+			"flies" : {
 				"type" : "FLYING",
 				"subtype" : "movementFlying"
 			},
-			"advSlayer":
-			{
+			"advSlayer" : {
 				"type" : "KING",
 				"val" : 2,
 				"valueType" : "ADDITIVE_VALUE"
 			},
-			"immuneToMind" :
-			{
+			"immuneToMind" : {
 				"type" : "MIND_IMMUNITY"
 			},
-			"deathStrike" :
-			{
+			"deathStrike" : {
 				"type" : "DOUBLE_DAMAGE_CHANCE",
 				"val" : 20
 			},
-			"deathStare" : 
-			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 20, "addInfo": {"situation": "melee"}},
-			"fearless" :
-                 {
+			"deathStare" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"val" : 20,
+				"addInfo" : {
+					"situation" : "melee"
+				}
+			},
+			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
 				"val" : 0
 			},
-			"descreaseMorale" :
-			{
+			"descreaseMorale" : {
 				"type" : "MORALE",
-					"propagator": "BATTLE_WIDE",
-					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"limiters" : [ "OPPOSITE_SIDE" ],
-					"val": -1
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
+					"OPPOSITE_SIDE"
+				],
+				"val" : -1
 			}
 		},
 		"graphics" : {
@@ -87,12 +92,12 @@
 			},
 			"timeBetweenFidgets" : 1
 		},
-		 "sound" : {
-			"attack": "AAGLATTK.wav",
-			"defend": "AAGLDFND.wav",
-			"killed": "AAGLKILL.wav",
-			"move": "AAGLMOVE.wav",
-			"wince": "AAGLWNCE.wav"
+		"sound" : {
+			"attack" : "AAGLATTK.wav",
+			"defend" : "AAGLDFND.wav",
+			"killed" : "AAGLKILL.wav",
+			"move" : "AAGLMOVE.wav",
+			"wince" : "AAGLWNCE.wav"
 		}
 	}
 }

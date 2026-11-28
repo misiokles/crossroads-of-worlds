@@ -1,40 +1,51 @@
 {
-	"vseglas" :
-	{
+	"vseglas" : {
 		"class" : "redcleric",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "sandcastle/heroes/vseglas/spec-small.bmp",
 			"specialtyLarge" : "sandcastle/heroes/vseglas/spec-large.bmp",
 			"large" : "sandcastle/heroes/vseglas/portrait-large.bmp",
 			"small" : "sandcastle/heroes/vseglas/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "salv1", "min" :  10, "max" : 15 },
-			{ "creature" : "salv2", "min" :  6, "max" :  9 },
-			{ "creature" : "salv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "salv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "salv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "salv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-        "skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "estates", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "estates",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Vseglas",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
 				"tooltip" : "Spell Bonus: Weakness",
 				"name" : "Weakness"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
 		"specialty" : {

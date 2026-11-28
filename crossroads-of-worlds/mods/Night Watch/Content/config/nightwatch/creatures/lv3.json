@@ -1,26 +1,24 @@
 {
-	"nwlv3":
-	{
-		"name" :
-		{
+	"nwlv3" : {
+		"name" : {
 			"plural" : "Griffins",
 			"singular" : "Griffin"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 18,
-			 "min" : 18
+		"advMapAmount" : {
+			"max" : 18,
+			"min" : 18
 		},
 		"faction" : "nightwatch",
-		"upgrades": ["nwlv3up"],
-		"hasDoubleWeek": true,
+		"upgrades" : [
+			"nwlv3up"
+		],
+		"hasDoubleWeek" : true,
 		"level" : 3,
 		"attack" : 10,
 		"defense" : 10,
-		"damage" :
-		{
-			 "min" : 3,
-			 "max" : 6
+		"damage" : {
+			"min" : 3,
+			"max" : 6
 		},
 		"growth" : 7,
 		"hitPoints" : 35,
@@ -29,47 +27,36 @@
 		"aiValue" : 343,
 		"horde" : 3,
 		"doubleWide" : true,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 200
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "nightwatch/creatures/battle/lv3.def",
 			"map" : "nightwatch/creatures/map/lv3.def",
 			"iconSmall" : "nightwatch/creatures/iconsSmall/lv3.bmp",
 			"iconLarge" : "nightwatch/creatures/iconsBig/lv3.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			}
 		},
-		"abilities":
-		{
-			"extraRetaliation" :
-			{
+		"abilities" : {
+			"extraRetaliation" : {
 				"type" : "ADDITIONAL_RETALIATION",
 				"val" : 1
 			},
-		       "flying" :
-			{
+			"flying" : {
 				"type" : "FLYING"
-			
 			}
 		},
-		"sound" :
-		{
-			"attack": "GRIFATTK.wav",
-			"defend": "GRIFDFND.wav",
-			"killed": "GRIFKILL.wav",
-			"move": "GRIFMOVE.wav",
-			"wince": "GRIFWNCE.wav"
+		"sound" : {
+			"attack" : "GRIFATTK.wav",
+			"defend" : "GRIFDFND.wav",
+			"killed" : "GRIFKILL.wav",
+			"move" : "GRIFMOVE.wav",
+			"wince" : "GRIFWNCE.wav"
 		}
 	}
 }
-
-
-

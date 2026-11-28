@@ -1,24 +1,32 @@
 {
-	"fabrok" :
-	{
+	"fabrok" : {
 		"class" : "feCastellan",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fen/heroes/fabrok/spec-small.bmp",
 			"specialtyLarge" : "fen/heroes/fabrok/spec-large.bmp",
 			"large" : "fen/heroes/fabrok/portrait-large.bmp",
 			"small" : "fen/heroes/fabrok/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "felv1", "min" : 9, "max" : 15 },
-			{ "creature" : "felv2", "min" :  6, "max" :  9 },
-			{ "creature" : "felv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "felv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "felv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "felv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[       
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -28,23 +36,20 @@
 				"skill" : "resistance"
 			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Fabrok",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Tarmans and Saints  Tarmans}\r\n\r\nIncreases the Attack and Defense skills of any Tarmans and Saints  Tarmans for each level attained after 7rd level. Additionally, Tarmans and Saints  Tarmans get a permanent +1 Speed bonus.",
-                "tooltip" : "{Tarmans and Saints  Tarmans}\r\n\r\nIncreases the Attack and Defense skills of any Tarmans and Saints  Tarmans for each level attained after 7rd level. Additionally, Tarmans and Saints  Tarmans get a permanent +1 Speed bonus.",
-                "name" : "Tarmans"
+				"tooltip" : "{Tarmans and Saints  Tarmans}\r\n\r\nIncreases the Attack and Defense skills of any Tarmans and Saints  Tarmans for each level attained after 7rd level. Additionally, Tarmans and Saints  Tarmans get a permanent +1 Speed bonus.",
+				"name" : "Tarmans"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
 		"specialty" : {
-		"creature" : "felv7"
+			"creature" : "felv7"
+		}
 	}
-  }
 }

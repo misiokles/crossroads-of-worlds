@@ -1,39 +1,47 @@
 {
-	"stefan" :
-	{
+	"stefan" : {
 		"class" : "redcleric",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "sandcastle/heroes/stefan/spec-small.bmp",
 			"specialtyLarge" : "sandcastle/heroes/stefan/spec-large.bmp",
 			"large" : "sandcastle/heroes/stefan/portrait-large.bmp",
 			"small" : "sandcastle/heroes/stefan/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "salv1", "min" :  10, "max" : 15 },
-			{ "creature" : "salv2", "min" :  6, "max" :  9 },
-			{ "creature" : "salv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "salv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "salv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "salv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "resistance", "level": "advanced" }
+		"skills" : [
+			{
+				"skill" : "resistance",
+				"level" : "advanced"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Stefan",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Intelligence}\r\n\r\nReceives a 5% per level bonus to Intelligence skill.",
 				"tooltip" : "Secondary Skill Bonus: Resistance",
 				"name" : "Resistance"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
 		"specialty" : {
@@ -46,6 +54,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}		
+		}
 	}
 }

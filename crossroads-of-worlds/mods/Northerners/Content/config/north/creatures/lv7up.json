@@ -1,70 +1,88 @@
 {
 	"ntlv7up" : {
 		"abilities" : {
-			"morale" : { 	"type" : "MORALE", "val" : 1, "valueType" : "AT_LEAST" },
-			"fear" :
-			{
+			"morale" : {
+				"type" : "MORALE",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
+			},
+			"fear" : {
 				"type" : "FEARFUL",
 				"val" : 10,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
-			"infernoVulnerablity" :
-			{
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				]
+			},
+			"infernoVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.inferno",
 				"val" : 35
 			},
-			"fireballVulnerablity" :
-			{
+			"fireballVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.fireball",
 				"val" : 35
 			},
-			"fireWallVulnerablity" :
-			{
+			"fireWallVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.fireWall",
 				"val" : 35
 			},
-			"immuneToWater" :
-			{
+			"immuneToWater" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"val" : 100,
 				"subtype" : "water"
 			},
-			"frostRingspellcaster" :
-			{
+			"frostRingspellcaster" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.stoneGaze",
 				"val" : 2,
 				"addInfo" : 60
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 2
 			},
-			"descreaseLuck" :
-			{
+			"descreaseLuck" : {
 				"type" : "LUCK",
 				"val" : -1,
-				"propagator": "BATTLE_WIDE",
+				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [ "OPPOSITE_SIDE" ]
+				"limiters" : [
+					"OPPOSITE_SIDE"
+				]
 			}
 		},
-		"advMapAmount" : {"max" : 8, "min" : 3},
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
+		},
 		"aiValue" : 7790,
 		"attack" : 25,
-		"cost" : { "gold" : 2800, "crystal" : 2 },
-		"damage" : {"max" : 45, "min" : 35},
+		"cost" : {
+			"gold" : 2800,
+			"crystal" : 2
+		},
+		"damage" : {
+			"max" : 45,
+			"min" : 35
+		},
 		"defense" : 23,
 		"faction" : "north",
 		"fightValue" : 6096,
 		"graphics" : {
 			"animation" : "north/creatures/battle/lv7up.def",
-			"animationTime" : { "attack" : 1.0, "idle" : 4, "walk" : 1.5 },
+			"animationTime" : {
+				"attack" : 1.0,
+				"idle" : 4,
+				"walk" : 1.5
+			},
 			"iconLarge" : "north/creatures/iconsBig/lv7upb.bmp",
 			"iconSmall" : "north/creatures/iconsSmall/lv7ups.bmp",
 			"map" : "north/creatures/map/lv7upmap.def",
@@ -72,9 +90,12 @@
 		},
 		"growth" : 1,
 		"hitPoints" : 240,
-        "doubleWide" : false,
+		"doubleWide" : false,
 		"level" : 7,
-		"name" : { "plural" : "Yetis", "singular" : "Yeti" },
+		"name" : {
+			"plural" : "Yetis",
+			"singular" : "Yeti"
+		},
 		"sound" : {
 			"attack" : "yetiattk.wav",
 			"defend" : "yetidfnd.wav",
@@ -82,6 +103,6 @@
 			"move" : "yetimove.wav",
 			"wince" : "yetiwnce.wav"
 		},
-		"speed" : 11,
+		"speed" : 11
 	}
 }

@@ -1,57 +1,97 @@
 {
-	"sandcastle" :
-	{
+	"sandcastle" : {
 		"name" : "Sand Castle",
-		"nativeTerrain": "sand",
+		"nativeTerrain" : "sand",
 		"alignment" : "neutral",
-		"creatureBackground" :
-		{
+		"creatureBackground" : {
 			"120px" : "sandcastle/creature-bg-120px.bmp",
 			"130px" : "sandcastle/creature-bg-130px.bmp"
 		},
 		"boat" : "boatCastle",
-		"town" :
-		{
-			"mapObject" :
-			{
+		"town" : {
+			"mapObject" : {
 				"filters" : {
-					"castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
-					"citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-					"fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ]
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					]
 				},
 				"templates" : {
-					"castle" :  { "animation" : "sandcastle/adventure-map/town/town-castle.def" },
-					"citadel" : { "animation" : "sandcastle/adventure-map/town/town-citadel.def" },
-					"fort"    : { "animation" : "sandcastle/adventure-map/town/town-fort.def" },
-					"village" : { "animation" : "sandcastle/adventure-map/town/town-village.def" },
-					"capitol" : { "animation" : "sandcastle/adventure-map/town/town-capitol.def" }
+					"castle" : {
+						"animation" : "sandcastle/adventure-map/town/town-castle.def"
+					},
+					"citadel" : {
+						"animation" : "sandcastle/adventure-map/town/town-citadel.def"
+					},
+					"fort" : {
+						"animation" : "sandcastle/adventure-map/town/town-fort.def"
+					},
+					"village" : {
+						"animation" : "sandcastle/adventure-map/town/town-village.def"
+					},
+					"capitol" : {
+						"animation" : "sandcastle/adventure-map/town/town-capitol.def"
+					}
 				}
 			},
 
-			"musicTheme" : [ "music/factions/sandcastle" ],
+			"musicTheme" : [
+				"music/factions/sandcastle"
+			],
 			"defaultTavern" : 5,
-			"tavern" :
-			{
-				"knight"       : 4,
-				"cleric"       : 4,
-				"ranger"       : 2,
-				"druid"        : 2,
-				"alchemist"    : 5,
-				"wizard"       : 5,
-				"demoniac"     : 5,
-				"heretic"      : 5,
-				"deathknight"  : 5,
-				"necromancer"  : 5,
-				"warlock"      : 5,
-				"overlord"     : 5,
-				"barbarian"    : 5,
-				"battlemage"   : 5,
-				"beastmaster"  : 5,
-				"witch"        : 5,
+			"tavern" : {
+				"knight" : 4,
+				"cleric" : 4,
+				"ranger" : 2,
+				"druid" : 2,
+				"alchemist" : 5,
+				"wizard" : 5,
+				"demoniac" : 5,
+				"heretic" : 5,
+				"deathknight" : 5,
+				"necromancer" : 5,
+				"warlock" : 5,
+				"overlord" : 5,
+				"barbarian" : 5,
+				"battlemage" : 5,
+				"beastmaster" : 5,
+				"witch" : 5,
 				"planeswalker" : 5,
 				"elementalist" : 5,
-                "redcleric"    : 5,
-                "redknight"    : 5
+				"redcleric" : 5,
+				"redknight" : 5
 			},
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
@@ -111,46 +151,152 @@
 				"waterWalk" : 10,
 				"weakness" : 8
 			},
-			"townBackground": "sandcastle/town-screen/background.bmp",
-			"guildWindow": "sandcastle/town-screen/mage-guild.bmp",
-			"buildingsIcons": "sandcastle/town-hall.def",
-			"hallBackground": "TPTHBKCS.BMP",
-            "primaryResource" : "gems",
-			"hallSlots":
-			[
-				[ [ "villageHall", "townHall", "cityHall", "capitol" ], [ "fort", "citadel", "castle" ], [ "tavern", "special1" ], [ "blacksmith" ] ],
-				[ [ "marketplace", "resourceSilo" ], [ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4", "mageGuild5" ], [ "special3" ] ],
-				[ [ "special2" ], [ "horde1", "horde1Upgr" ] ],
-				[ [ "dwellingLvl1", "dwellingUpLvl1", "dwellingUp2Lvl1" ], [ "dwellingLvl2", "dwellingUpLvl2", "dwellingUp2Lvl2" ], [ "dwellingLvl3", "dwellingUpLvl3" ], [ "dwellingLvl4", "dwellingUpLvl4" ] ],
-				[ [ "dwellingLvl5", "dwellingUpLvl5" ], [ "dwellingLvl6", "dwellingUpLvl6", "dwellingUp2Lvl6" ], [ "dwellingLvl7", "dwellingUpLvl7" ] ]
+			"townBackground" : "sandcastle/town-screen/background.bmp",
+			"guildWindow" : "sandcastle/town-screen/mage-guild.bmp",
+			"buildingsIcons" : "sandcastle/town-hall.def",
+			"hallBackground" : "TPTHBKCS.BMP",
+			"primaryResource" : "gems",
+			"hallSlots" : [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern",
+						"special1"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"special3"
+					]
+				],
+				[
+					[
+						"special2"
+					],
+					[
+						"horde1",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"dwellingUp2Lvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2",
+						"dwellingUp2Lvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"dwellingUp2Lvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					]
+				]
 			],
-			"creatures" :
-			[
-				["salv1", "salv1up", "salv1up2"],
-				["salv2", "salv2up", "salv2up2"],
-				["salv3", "salv3up"],
-				["salv4cr", "salv4crup"],
-				["salv5", "salv5up"],
-				["salv6", "salv6up", "salv6up2"],
-				["salv7", "salv7up" ]
+			"creatures" : [
+				[
+					"salv1",
+					"salv1up",
+					"salv1up2"
+				],
+				[
+					"salv2",
+					"salv2up",
+					"salv2up2"
+				],
+				[
+					"salv3",
+					"salv3up"
+				],
+				[
+					"salv4cr",
+					"salv4crup"
+				],
+				[
+					"salv5",
+					"salv5up"
+				],
+				[
+					"salv6",
+					"salv6up",
+					"salv6up2"
+				],
+				[
+					"salv7",
+					"salv7up"
+				]
 			],
-			"horde" : [ 2, -1 ],
+			"horde" : [
+				2,
+				-1
+			],
 			"icons" : {
 				"fort" : {
 					"built" : {
 						"large" : "sandcastle/icons/fort-builded-big.bmp",
 						"small" : "sandcastle/icons/fort-builded-small.bmp"
 					},
-					"normal" : { "large" : "sandcastle/icons/fort-big.bmp", "small" : "sandcastle/icons/fort-small.bmp" }
+					"normal" : {
+						"large" : "sandcastle/icons/fort-big.bmp",
+						"small" : "sandcastle/icons/fort-small.bmp"
+					}
 				},
 				"village" : {
 					"built" : {
 						"large" : "sandcastle/icons/hall-builded-big.bmp",
 						"small" : "sandcastle/icons/hall-builded-small.bmp"
 					},
-					"normal" : { "large" : "sandcastle/icons/hall-big.bmp", "small" : "sandcastle/icons/hall-small.bmp" }
+					"normal" : {
+						"large" : "sandcastle/icons/hall-big.bmp",
+						"small" : "sandcastle/icons/hall-small.bmp"
+					}
 				}
-                        },
+			},
 			"mageGuild" : 5,
 			"moatAbility" : "castleMoat",
 			"names" : [
@@ -179,4 +325,3 @@
 		}
 	}
 }
-

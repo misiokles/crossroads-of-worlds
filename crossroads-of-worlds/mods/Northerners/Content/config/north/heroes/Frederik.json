@@ -1,32 +1,44 @@
 {
-	"frederik" :
-	{
+	"frederik" : {
 		"class" : "ntPaladin",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "north/heroes/frederik/spec-small.bmp",
 			"specialtyLarge" : "north/heroes/frederik/spec-large.bmp",
 			"large" : "north/heroes/frederik/portrait-large.bmp",
 			"small" : "north/heroes/frederik/portrait-small.bmp"
 		},
-        "army" :
-		[
-			{ "creature" : "ntlv1", "min" : 10, "max" : 15 },
-			{ "creature" : "ntlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "ntlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "ntlv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ntlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "ntlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "resistance", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "resistance",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Frederik",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Resistance}\r\n\r\nReceives a 5% per level bonus to Resistance skill.",
 				"tooltip" : "Secondary Skill Bonus: Resistance",
 				"name" : "Resistance"

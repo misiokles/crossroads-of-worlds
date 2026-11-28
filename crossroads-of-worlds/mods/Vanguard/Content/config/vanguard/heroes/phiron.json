@@ -1,23 +1,31 @@
 {
-	"phiron" :
-	{
+	"phiron" : {
 		"class" : "apTrainman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "vanguard/heroes/phiron/spec-small.bmp",
 			"specialtyLarge" : "vanguard/heroes/phiron/spec-large.bmp",
 			"large" : "vanguard/heroes/phiron/portrait-large.bmp",
 			"small" : "vanguard/heroes/phiron/portrait-small.bmp"
 		},
-                "army" :
-		[
-			{ "creature" : "aplv1", "min" : 9, "max" : 15 },
-			{ "creature" : "aplv2", "min" :  6, "max" :  9 },
-			{ "creature" : "aplv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "aplv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "aplv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "aplv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -25,14 +33,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Phiron",
 			"biography" : "undetermined.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Armorer}\r\n\r\nReceives a 5% per level bonus to Armorer skill.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"

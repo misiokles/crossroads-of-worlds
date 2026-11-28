@@ -1,47 +1,52 @@
 {
-	"glirari" :
-	{
+	"glirari" : {
 		"class" : "feChaplain",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fen/heroes/glirari/spec-small.bmp",
 			"specialtyLarge" : "fen/heroes/glirari/spec-large.bmp",
 			"large" : "fen/heroes/glirari/portrait-large.bmp",
 			"small" : "fen/heroes/glirari/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "felv1", "min" : 9, "max" : 15 },
-			{ "creature" : "felv2", "min" :  6, "max" :  9 },
-			{ "creature" : "felv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "felv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "felv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "felv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
-                       {
+		"skills" : [
+			{
 				"level" : "basic",
 				"skill" : "sorcery"
 			},
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Glirari",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Sorcery}\r\n\r\nReceives a 5% per level bonus to Sorcery skill.",
 				"tooltip" : "Secondary Skill Bonus: Sorcery",
 				"name" : "Sorcery"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 		"specialty" : {
@@ -55,6 +60,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}				
+		}
 	}
 }

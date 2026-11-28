@@ -1,58 +1,97 @@
 {
-	"underworld" :
-	{
+	"underworld" : {
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"nativeTerrain" : "subterra",
 		"name" : "Underworld",
-		"creatureBackground" :
-		{
+		"creatureBackground" : {
 			"120px" : "underworld/creature-bg-120px.bmp",
 			"130px" : "underworld/creature-bg-130px.bmp"
 		},
-		"town" :
-		{
-			"mapObject" :
-			{
+		"town" : {
+			"mapObject" : {
 				"filters" : {
-					"castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
-					"citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-					"fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ]
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					]
 				},
 				"templates" : {
-					"capitol" : { "animation" : "underworld/adventure-map/town/town-capitol.def" },
-					"castle" :  { "animation" : "underworld/adventure-map/town/town-castle.def" },
-					"citadel" : { "animation" : "underworld/adventure-map/town/town-citadel.def" },
-					"fort"    : { "animation" : "underworld/adventure-map/town/town-fort.def" },
-					"village" : { "animation" : "underworld/adventure-map/town/town-village.def" }
-					
+					"capitol" : {
+						"animation" : "underworld/adventure-map/town/town-capitol.def"
+					},
+					"castle" : {
+						"animation" : "underworld/adventure-map/town/town-castle.def"
+					},
+					"citadel" : {
+						"animation" : "underworld/adventure-map/town/town-citadel.def"
+					},
+					"fort" : {
+						"animation" : "underworld/adventure-map/town/town-fort.def"
+					},
+					"village" : {
+						"animation" : "underworld/adventure-map/town/town-village.def"
+					}
 				}
 			},
 
-			"musicTheme" : [ "music/factions/underworld" ],
+			"musicTheme" : [
+				"music/factions/underworld"
+			],
 			"defaultTavern" : 5,
-			"tavern" :
-			{
-				"knight"       : 4,
-				"cleric"       : 4,
-				"ranger"       : 2,
-				"druid"        : 2,
-				"alchemist"    : 5,
-				"wizard"       : 5,
-				"demoniac"     : 5,
-				"heretic"      : 5,
-				"deathknight"  : 5,
-				"necromancer"  : 5,
-				"warlock"      : 5,
-				"overlord"     : 5,
-				"barbarian"    : 5,
-				"battlemage"   : 5,
-				"beastmaster"  : 5,
-				"witch"        : 5,
+			"tavern" : {
+				"knight" : 4,
+				"cleric" : 4,
+				"ranger" : 2,
+				"druid" : 2,
+				"alchemist" : 5,
+				"wizard" : 5,
+				"demoniac" : 5,
+				"heretic" : 5,
+				"deathknight" : 5,
+				"necromancer" : 5,
+				"warlock" : 5,
+				"overlord" : 5,
+				"barbarian" : 5,
+				"battlemage" : 5,
+				"beastmaster" : 5,
+				"witch" : 5,
 				"planeswalker" : 5,
 				"elementalist" : 5,
-                "unPrelate"    : 5,
-                "unDignitary"    : 5
+				"unPrelate" : 5,
+				"unDignitary" : 5
 			},
 			"tavernVideo" : "TAVERN.BIK",
 			"guildBackground" : "TPMAGE.bmp",
@@ -112,46 +151,152 @@
 				"waterWalk" : 10,
 				"weakness" : 8
 			},
-			"townBackground": "underworld/town-screen/background.bmp",
-			"guildWindow": "underworld/town-screen/mage-guild.bmp",
-			"buildingsIcons": "underworld/town-hall.def",
-			"hallBackground": "TPTHBKCS",
-            "primaryResource" : "sulfur",
-			"hallSlots":
-			[
-				[ [ "villageHall", "townHall", "cityHall", "capitol" ], [ "fort", "citadel", "castle" ], [ "tavern", "special3" ], [ "blacksmith" ] ],
-				[ [ "marketplace", "resourceSilo" ], [ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4", "mageGuild5" ], [ "special2" ] ],
-				[ [ "special1" ], [ "horde1", "horde1Upgr" ] ],
-				[ [ "dwellingLvl1", "dwellingUpLvl1", "dwellingUp2Lvl1" ], [ "dwellingLvl2", "dwellingUpLvl2", "dwellingUp2Lvl2" ], [ "dwellingLvl3", "dwellingUpLvl3" ], [ "dwellingLvl4", "dwellingUpLvl4" ] ],
-				[ [ "dwellingLvl5", "dwellingUpLvl5" ], [ "dwellingLvl6", "dwellingUpLvl6", "dwellingUp2Lvl6" ], [ "dwellingLvl7", "dwellingUpLvl7" ] ]
+			"townBackground" : "underworld/town-screen/background.bmp",
+			"guildWindow" : "underworld/town-screen/mage-guild.bmp",
+			"buildingsIcons" : "underworld/town-hall.def",
+			"hallBackground" : "TPTHBKCS",
+			"primaryResource" : "sulfur",
+			"hallSlots" : [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern",
+						"special3"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"special2"
+					]
+				],
+				[
+					[
+						"special1"
+					],
+					[
+						"horde1",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"dwellingUp2Lvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2",
+						"dwellingUp2Lvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"dwellingUp2Lvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					]
+				]
 			],
-			"creatures" :
-			[
-				["unSpearman", "unEliteSpearman", "unRoyalSpearman"],
-				["unCrossbowman", "unEliteCrossbowman", "unRoyalCrossbowman"],
-				["unScorpohand1", "unScorpohand2"],
-				["unMedusasCrusader", "unMedusasKnight"],
-				["unEnoch", "unEcclesiastes"],
-				["unCavalry", "unRoyalCavalry", "unGoldenCavalry"],
-				["unDragon1", "unDragon2" ]
+			"creatures" : [
+				[
+					"unSpearman",
+					"unEliteSpearman",
+					"unRoyalSpearman"
+				],
+				[
+					"unCrossbowman",
+					"unEliteCrossbowman",
+					"unRoyalCrossbowman"
+				],
+				[
+					"unScorpohand1",
+					"unScorpohand2"
+				],
+				[
+					"unMedusasCrusader",
+					"unMedusasKnight"
+				],
+				[
+					"unEnoch",
+					"unEcclesiastes"
+				],
+				[
+					"unCavalry",
+					"unRoyalCavalry",
+					"unGoldenCavalry"
+				],
+				[
+					"unDragon1",
+					"unDragon2"
+				]
 			],
-			"horde" : [ 2, -1 ],
+			"horde" : [
+				2,
+				-1
+			],
 			"icons" : {
 				"fort" : {
 					"built" : {
 						"large" : "underworld/icons/fort-builded-big.bmp",
 						"small" : "underworld/icons/fort-builded-small.bmp"
 					},
-					"normal" : { "large" : "underworld/icons/fort-big.bmp", "small" : "underworld/icons/fort-small.bmp" }
+					"normal" : {
+						"large" : "underworld/icons/fort-big.bmp",
+						"small" : "underworld/icons/fort-small.bmp"
+					}
 				},
 				"village" : {
 					"built" : {
 						"large" : "underworld/icons/hall-builded-big.bmp",
 						"small" : "underworld/icons/hall-builded-small.bmp"
 					},
-					"normal" : { "large" : "underworld/icons/hall-big.bmp", "small" : "underworld/icons/hall-small.bmp" }
+					"normal" : {
+						"large" : "underworld/icons/hall-big.bmp",
+						"small" : "underworld/icons/hall-small.bmp"
+					}
 				}
-                        },
+			},
 			"mageGuild" : 5,
 			"moatAbility" : "castleMoat",
 			"names" : [
@@ -179,4 +324,3 @@
 		}
 	}
 }
-

@@ -1,23 +1,31 @@
 {
-	"rauvvaya" :
-	{
+	"rauvvaya" : {
 		"class" : "preceptors",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "tenebrae/heroes/rauvvaya/spec-small.bmp",
 			"specialtyLarge" : "tenebrae/heroes/rauvvaya/spec-large.bmp",
 			"large" : "tenebrae/heroes/rauvvaya/portrait-large.bmp",
 			"small" : "tenebrae/heroes/rauvvaya/portrait-small.bmp"
 		},
-                "army" :
-		[
-			{ "creature" : "tenlv1", "min" :  9, "max" : 15 },
-			{ "creature" : "tenlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "tenlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "tenlv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "tenlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "tenlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "offence"
@@ -25,14 +33,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Rauvvaya",
 			"biography" : "undetermined.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Offence}\r\n\r\nReceives a 5% per level bonus to Offence skill.",
 				"tooltip" : "Secondary Skill Bonus: Offence",
 				"name" : "Offence"

@@ -1,25 +1,23 @@
 {
-	"aplv2up":
-	{
-		"name" :
-		{
+	"aplv2up" : {
+		"name" : {
 			"plural" : "Marksmans",
 			"singular" : "Marksman"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 20,
-			 "min" : 9
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 9
 		},
 		"faction" : "vanguard",
-		"upgrades": ["aplv2up2"],
+		"upgrades" : [
+			"aplv2up2"
+		],
 		"level" : 2,
 		"attack" : 9,
 		"defense" : 5,
-		"damage" :
-		{
-			 "min" : 3,
-			 "max" : 5
+		"damage" : {
+			"min" : 3,
+			"max" : 5
 		},
 		"growth" : 7,
 		"hitPoints" : 10,
@@ -27,29 +25,24 @@
 		"fightValue" : 433,
 		"aiValue" : 4260,
 		"shots" : 18,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 150
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "vanguard/creatures/battle/lv2up.def",
-			"map" :       "vanguard/creatures/map/lv2upmap.def",
+			"map" : "vanguard/creatures/map/lv2upmap.def",
 			"iconSmall" : "vanguard/creatures/iconsSmall/lv2ups.bmp",
 			"iconLarge" : "vanguard/creatures/iconsBig/lv2upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
-				"projectile": "PELFX.DEF",
+			"missile" : {
+				"projectile" : "PELFX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -57,34 +50,42 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "LCRSATTK.wav",
-			"defend": "LCRSDFND.wav",
-			"killed": "LCRSKILL.wav",
-			"move": "LCRSMOVE.wav",
-			"shoot": "LCRSSHOT.wav",
-			"wince": "LCRSWNCE.wav"
 		},
-		"abilities" :
-		{
-			"canShoot" :
-			{
+		"sound" : {
+			"attack" : "LCRSATTK.wav",
+			"defend" : "LCRSDFND.wav",
+			"killed" : "LCRSKILL.wav",
+			"move" : "LCRSMOVE.wav",
+			"shoot" : "LCRSSHOT.wav",
+			"wince" : "LCRSWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"rangedRetaliation"	:
-			{
+			"rangedRetaliation" : {
 				"type" : "RANGED_RETALIATION"
-			 },
-			"extraAttack" :
-			{
-				"type": "ADDITIONAL_ATTACK",
+			},
+			"extraAttack" : {
+				"type" : "ADDITIONAL_ATTACK",
 				"val" : 1,
-				"effectRange": "ONLY_DISTANCE_FIGHT",
+				"effectRange" : "ONLY_DISTANCE_FIGHT"
 			}
-		}	
+		}
 	}
 }

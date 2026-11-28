@@ -1,23 +1,31 @@
 {
-	"gulak" :
-	{
+	"gulak" : {
 		"class" : "hiForecaster",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "highland/heroes/gulak/spec-small.bmp",
 			"specialtyLarge" : "highland/heroes/gulak/spec-large.bmp",
 			"large" : "highland/heroes/gulak/portrait-large.bmp",
 			"small" : "highland/heroes/gulak/portrait-small.bmp"
 		},
-         "army" :
-		[
-			{ "creature" : "hilv1", "min" : 9, "max" : 15 },
-			{ "creature" : "hilv2", "min" :  6, "max" :  9 },
-			{ "creature" : "hilv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "hilv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "hilv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hilv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "intelligence"
@@ -25,21 +33,18 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Gulak",
 			"biography" : "",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Spell Bonus: Haste can cast the Prayer spell with increased effectiveness",
 				"tooltip" : "Spell Bonus: Prayer",
 				"name" : "Prayer"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"prayer"
 		],
 		"specialty" : {

@@ -2,23 +2,36 @@
 	"core:warMachineFactory" : {
 		"types" : {
 			"armoury" : {
-//                "object1" : {              
+				//                "object1" : {
 				"name" : "Armoury",
-				"creatures" : [[ "ntSnowyTent" ]],
+				"creatures" : [
+					[
+						"ntSnowyTent"
+					]
+				],
 				"templates" : {
 					"base" : {
 						"animation" : "north/creatures/dwellings/armoury.def",
-                        "visitableFrom" : [ "+++", "+++", "+++" ], 
-						"mask" : [ "VVVV", "VBBV", "BBBB", "VBAB" ]
+						"visitableFrom" : [
+							"+++",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"BBBB",
+							"VBAB"
+						]
 					}
 				},
-					"rmg" : {
-						"zoneLimit"    : 5,
-						"value"        : 498,
-						"rarity"    : 98
-					}
-//				}
+				"rmg" : {
+					"zoneLimit" : 5,
+					"value" : 498,
+					"rarity" : 98
+				}
+				//				}
 			}
-		}		
+		}
 	}
 }

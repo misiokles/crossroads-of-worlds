@@ -1,24 +1,20 @@
 {
-	"unlv4sn":
-	{
-		"name" :
-		{
+	"unlv4sn" : {
+		"name" : {
 			"plural" : "Underworld Snipers",
 			"singular" : "Underworld Sniper"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 16,
-			 "min" : 10
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 10
 		},
 		"faction" : "underworld",
 		"level" : 4,
 		"attack" : 10,
 		"defense" : 10,
-		"damage" :
-		{
-			 "min" : 6,
-			 "max" : 8
+		"damage" : {
+			"min" : 6,
+			"max" : 8
 		},
 		"growth" : 4,
 		"hitPoints" : 25,
@@ -26,30 +22,24 @@
 		"shots" : 32,
 		"fightValue" : 469,
 		"aiValue" : 479,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 400
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "underworld/creatures/battle/lv4sn.def",
 			"map" : "underworld/creatures/map/lv4sn.def",
 			"iconSmall" : "underworld/creatures/iconsSmall/lv4sn.bmp",
 			"iconLarge" : "underworld/creatures/iconsBig/lv4sn.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
-				 
 			},
-			"missile" :
-			{
-				"projectile": "PELFX.DEF",
+			"missile" : {
+				"projectile" : "PELFX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -57,37 +47,44 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "HCRSATTK.wav",
-			"defend": "HCRSDFND.wav",
-			"killed": "HCRSKILL.wav",
-			"move": "HCRSMOVE.wav",
-			"shoot": "HCRSSHOT.wav",
-			"wince": "HCRSWNCE.wav"
-              },
-		"abilities":
-		{
-			"noPenalty" : 
-			{
+		},
+		"sound" : {
+			"attack" : "HCRSATTK.wav",
+			"defend" : "HCRSDFND.wav",
+			"killed" : "HCRSKILL.wav",
+			"move" : "HCRSMOVE.wav",
+			"shoot" : "HCRSSHOT.wav",
+			"wince" : "HCRSWNCE.wav"
+		},
+		"abilities" : {
+			"noPenalty" : {
 				"type" : "NO_WALL_PENALTY"
 			},
-		"earthImmunity" : 
-			{
+			"earthImmunity" : {
 				"type" : "SPELL_SCHOOL_IMMUNITY",
 				"subtype" : "earth"
 			},
-		   "canShoot" :
-			{
+			"canShoot" : {
 				"type" : "SHOOTER"
-			 },
-		"noDistancePenalty" :	
-			{
+			},
+			"noDistancePenalty" : {
 				"type" : "NO_DISTANCE_PENALTY"
-			 }
-		}	
+			}
+		}
 	}
 }

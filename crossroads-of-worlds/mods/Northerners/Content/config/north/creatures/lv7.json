@@ -1,64 +1,78 @@
 {
 	"ntlv7" : {
 		"abilities" : {
-			"morale" : { 	"type" : "MORALE", "val" : 1, "valueType" : "AT_LEAST" },
-			"infernoVulnerablity" :
-			{
+			"morale" : {
+				"type" : "MORALE",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
+			},
+			"infernoVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.inferno",
 				"val" : 35
 			},
-			"fireballVulnerablity" :
-			{
+			"fireballVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.fireball",
 				"val" : 35
 			},
-			"fireWallVulnerablity" :
-			{
+			"fireWallVulnerablity" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"subtype" : "spell.fireWall",
 				"val" : 35
 			},
-			"immuneToWater" :
-			{
+			"immuneToWater" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"val" : 100,
 				"subtype" : "water"
 			},
-			"frostRingspellcaster" :
-			{
+			"frostRingspellcaster" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.stoneGaze",
 				"val" : 2,
 				"addInfo" : 60
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 2
 			},
-			"descreaseLuck" :
-			{
+			"descreaseLuck" : {
 				"type" : "LUCK",
 				"val" : -1,
-				"propagator": "BATTLE_WIDE",
+				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [ "OPPOSITE_SIDE" ]
+				"limiters" : [
+					"OPPOSITE_SIDE"
+				]
 			}
 		},
-		"advMapAmount" : {"max" : 10, "min" : 4},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
 		"aiValue" : 4200,
 		"attack" : 21,
-		"cost" : { "gold" : 1800, "crystal" : 1 },
-		"damage" : {"max" : 40, "min" : 30},
+		"cost" : {
+			"gold" : 1800,
+			"crystal" : 1
+		},
+		"damage" : {
+			"max" : 40,
+			"min" : 30
+		},
 		"defense" : 19,
 		"faction" : "north",
-		"upgrades": ["ntlv7up"],
+		"upgrades" : [
+			"ntlv7up"
+		],
 		"fightValue" : 3383,
 		"graphics" : {
 			"animation" : "north/creatures/battle/lv7.def",
-			"animationTime" : { "attack" : 1.0, "idle" : 4, "walk" : 1.5 },
+			"animationTime" : {
+				"attack" : 1.0,
+				"idle" : 4,
+				"walk" : 1.5
+			},
 			"iconLarge" : "north/creatures/iconsBig/lv7b.bmp",
 			"iconSmall" : "north/creatures/iconsSmall/lv7s.bmp",
 			"map" : "north/creatures/map/lv7map.def",
@@ -66,9 +80,12 @@
 		},
 		"growth" : 1,
 		"hitPoints" : 180,
-                "doubleWide" : false,
+		"doubleWide" : false,
 		"level" : 7,
-		"name" : { "plural" : "Bigfoots", "singular" : "Bigfoot" },
+		"name" : {
+			"plural" : "Bigfoots",
+			"singular" : "Bigfoot"
+		},
 		"sound" : {
 			"attack" : "yetiattk.wav",
 			"defend" : "yetidfnd.wav",
@@ -76,6 +93,6 @@
 			"move" : "yetimove.wav",
 			"wince" : "yetiwnce.wav"
 		},
-		"speed" : 8,
+		"speed" : 8
 	}
 }

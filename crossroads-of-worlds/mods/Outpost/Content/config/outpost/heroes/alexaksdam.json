@@ -1,23 +1,31 @@
 {
-	"qualexaksdam" :
-	{
+	"qualexaksdam" : {
 		"class" : "opVicar",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "outpost/heroes/alexaksdam/spec-small.bmp",
 			"specialtyLarge" : "outpost/heroes/alexaksdam/spec-large.bmp",
 			"large" : "outpost/heroes/alexaksdam/portrait-large.bmp",
 			"small" : "outpost/heroes/alexaksdam/portrait-small.bmp"
 		},
-              "army" :
-		[
-			{ "creature" : "qulv1", "min" : 9, "max" : 15 },
-			{ "creature" : "qulv2", "min" :  6, "max" :  9 },
-			{ "creature" : "qulv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "qulv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "qulv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "qulv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "intelligence"
@@ -25,21 +33,18 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Alexaksdam",
 			"biography" : "",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Spell Bonus: Haste can cast the Prayer spell with increased effectiveness",
 				"tooltip" : "Spell Bonus: Prayer",
 				"name" : "Prayer"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"prayer"
 		],
 		"specialty" : {

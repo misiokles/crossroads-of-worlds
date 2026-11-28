@@ -1,39 +1,50 @@
 {
-	"ikki" :
-	{
+	"ikki" : {
 		"class" : "advisor",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "imperium/heroes/ikki/spec-small.bmp",
 			"specialtyLarge" : "imperium/heroes/ikki/spec-large.bmp",
 			"large" : "imperium/heroes/ikki/portrait-large.bmp",
 			"small" : "imperium/heroes/ikki/portrait-small.bmp"
 		},
-                "army" :
-		[
-			{ "creature" : "itlv1", "min" : 9, "max" : 15 },
-			{ "creature" : "itlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "itlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "itlv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "itlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "itlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "diplomacy", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "diplomacy",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Ikki",
 			"biography" : "",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Spell Bonus: Fire Wall Spell can cast the Fly Hero ",
 				"tooltip" : "Spell Bonus: Fire Wall",
 				"name" : "Fire Wall"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"fireWall"
 		],
 		"specialty" : {

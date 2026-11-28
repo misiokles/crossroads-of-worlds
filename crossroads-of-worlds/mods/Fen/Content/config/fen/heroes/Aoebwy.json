@@ -1,25 +1,33 @@
 {
-	"aoebwy" :
-	{
+	"aoebwy" : {
 		"class" : "feChaplain",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fen/heroes/aoebwy/spec-small.bmp",
 			"specialtyLarge" : "fen/heroes/aoebwy/spec-large.bmp",
 			"large" : "fen/heroes/aoebwy/portrait-large.bmp",
 			"small" : "fen/heroes/aoebwy/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "felv1", "min" : 9, "max" : 15 },
-			{ "creature" : "felv2", "min" :  6, "max" :  9 },
-			{ "creature" : "felv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "felv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "felv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "felv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "mysticism"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Aoebwy",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Mercury + 1}\r\n\r\nIncreases kingdom's income by 1 mercury per day",
 				"tooltip" : "+1 Mercury each day",
 				"name" : "+1 Mercury"

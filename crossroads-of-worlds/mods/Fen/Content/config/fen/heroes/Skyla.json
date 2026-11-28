@@ -1,25 +1,33 @@
 {
-	"skyla" :
-	{
+	"skyla" : {
 		"class" : "feChaplain",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fen/heroes/skyla/spec-small.bmp",
 			"specialtyLarge" : "fen/heroes/skyla/spec-large.bmp",
 			"large" : "fen/heroes/skyla/portrait-large.bmp",
 			"small" : "fen/heroes/skyla/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "felv1", "min" : 9, "max" : 15 },
-			{ "creature" : "felv2", "min" :  6, "max" :  9 },
-			{ "creature" : "felv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "felv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "felv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "felv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Skyla",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Logistics}\r\n\r\nReceives a 5% per level bonus to Logistics skill.",
 				"tooltip" : "Secondary Skill Bonus: Logistics",
 				"name" : "Logistics"
@@ -51,6 +57,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}				
+		}
 	}
 }

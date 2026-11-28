@@ -1,23 +1,31 @@
 {
-	"qugalina" :
-	{
+	"qugalina" : {
 		"class" : "opVicar",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "outpost/heroes/galina/spec-small.bmp",
 			"specialtyLarge" : "outpost/heroes/galina/spec-large.bmp",
 			"large" : "outpost/heroes/galina/portrait-large.bmp",
 			"small" : "outpost/heroes/galina/portrait-small.bmp"
 		},
-               "army" :
-		[
-			{ "creature" : "qulv1", "min" : 9, "max" : 15 },
-			{ "creature" : "qulv2", "min" :  6, "max" :  9 },
-			{ "creature" : "qulv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "qulv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "qulv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "qulv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "sorcery"
@@ -25,21 +33,18 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Galina",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Sorcery}\r\n\r\nReceives a 5% per level bonus to Sorcery skill.",
 				"tooltip" : "Secondary Skill Bonus: Sorcery",
 				"name" : "Sorcery"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 		"specialty" : {

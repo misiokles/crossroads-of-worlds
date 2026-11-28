@@ -1,25 +1,33 @@
 {
-	"turesh" :
-	{
+	"turesh" : {
 		"class" : "unPrelate",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "underworld/heroes/turesh/spec-small.bmp",
 			"specialtyLarge" : "underworld/heroes/turesh/spec-large.bmp",
 			"large" : "underworld/heroes/turesh/portrait-large.bmp",
 			"small" : "underworld/heroes/turesh/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "unSpearman", "min" : 10, "max" : 15 },
-			{ "creature" : "unCrossbowman", "min" :  6, "max" :  9 },
-			{ "creature" : "unScorpohand1", "min" :  4, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "unSpearman",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "unCrossbowman",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "unScorpohand1",
+				"min" : 4,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Turesh",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"tooltip" : "Secondary Skill Bonus: Logistics",
 				"name" : "Logistics",
 				"description" : "{Logistics}\r\n\r\nReceives a 5% per level bonus to movement points at land."
@@ -51,6 +57,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}				
+		}
 	}
 }

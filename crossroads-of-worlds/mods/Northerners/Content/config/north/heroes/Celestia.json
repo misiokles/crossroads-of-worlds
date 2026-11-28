@@ -1,32 +1,44 @@
 {
-	"celestia" :
-	{
+	"celestia" : {
 		"class" : "ntPaladin",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "north/heroes/celestia/spec-small.bmp",
 			"specialtyLarge" : "north/heroes/celestia/spec-large.bmp",
 			"large" : "north/heroes/celestia/portrait-large.bmp",
 			"small" : "north/heroes/celestia/portrait-small.bmp"
 		},
-        "army" :
-		[
-			{ "creature" : "ntlv1", "min" : 10, "max" : 15 },
-			{ "creature" : "ntlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "ntlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "ntlv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ntlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "ntlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "armorer", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Celestia",
 			"biography" : "undetermined.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Armorer}\r\n\r\nReceives a 5% per level bonus to Armorer skill.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"
@@ -43,6 +55,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}		
+		}
 	}
 }

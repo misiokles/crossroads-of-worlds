@@ -1,39 +1,50 @@
 {
-	"protant" :
-	{
+	"protant" : {
 		"class" : "archduke",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "tenebrae/heroes/protant/spec-small.bmp",
 			"specialtyLarge" : "tenebrae/heroes/protant/spec-large.bmp",
 			"large" : "tenebrae/heroes/protant/portrait-large.bmp",
 			"small" : "tenebrae/heroes/protant/portrait-small.bmp"
 		},
-                "army" :
-		[
-			{ "creature" : "tenlv1", "min" :  9, "max" : 15 },
-			{ "creature" : "tenlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "tenlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "tenlv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "tenlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "tenlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "estates", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "estates",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Protant",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
 				"tooltip" : "Spell Bonus: Weakness",
 				"name" : "Weakness"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
 		"specialty" : {
@@ -47,6 +58,3 @@
 		}
 	}
 }
-
-
-

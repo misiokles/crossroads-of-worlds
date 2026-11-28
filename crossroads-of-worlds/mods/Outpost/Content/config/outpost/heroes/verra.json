@@ -1,23 +1,31 @@
 {
-	"quverra" :
-	{
+	"quverra" : {
 		"class" : "opVicar",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "outpost/heroes/verra/spec-small.bmp",
 			"specialtyLarge" : "outpost/heroes/verra/spec-large.bmp",
 			"large" : "outpost/heroes/verra/portrait-large.bmp",
 			"small" : "outpost/heroes/verra/portrait-small.bmp"
 		},
-                "army" :
-		[
-			{ "creature" : "qulv1", "min" : 9, "max" : 15 },
-			{ "creature" : "qulv2", "min" :  6, "max" :  9 },
-			{ "creature" : "qulv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "qulv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "qulv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "qulv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -25,14 +33,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Verra",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Logistics}\r\n\r\nReceives a 5% per level bonus to Logistics skill.",
 				"tooltip" : "Secondary Skill Bonus: Logistics",
 				"name" : "Logistics"
@@ -52,5 +58,3 @@
 		}
 	}
 }
-
-

@@ -1,26 +1,33 @@
 {
-	"patricia" :
-	{
+	"patricia" : {
 		"class" : "redknight",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "sandcastle/heroes/patricia/spec-small.bmp",
 			"specialtyLarge" : "sandcastle/heroes/patricia/spec-large.bmp",
 			"large" : "sandcastle/heroes/patricia/portrait-large.bmp",
 			"small" : "sandcastle/heroes/patricia/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "salv1", "min" :  10, "max" : 15 },
-			{ "creature" : "salv2", "min" :  6, "max" :  9 },
-			{ "creature" : "salv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "salv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "salv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "salv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -28,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Patricia",
 			"biography" : "undetermined.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Armorer}\r\n\r\nReceives a 5% per level bonus to Armorer skill.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"
@@ -52,6 +57,6 @@
 					"valueType" : "PERCENT_TO_TARGET_TYPE"
 				}
 			}
-		}		
+		}
 	}
 }

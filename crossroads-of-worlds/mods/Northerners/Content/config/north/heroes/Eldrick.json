@@ -1,36 +1,47 @@
 {
-	"eldrick" :
-	{
+	"eldrick" : {
 		"class" : "ntMentor",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "north/heroes/eldrick/spec-small.bmp",
 			"specialtyLarge" : "north/heroes/eldrick/spec-large.bmp",
 			"large" : "north/heroes/eldrick/portrait-large.bmp",
 			"small" : "north/heroes/eldrick/portrait-small.bmp"
 		},
-        "army" :
-		[
-			{ "creature" : "ntlv1", "min" : 10, "max" : 15 },
-			{ "creature" : "ntlv2", "min" :  6, "max" :  9 },
-			{ "creature" : "ntlv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "ntlv1",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "ntlv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "ntlv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "intelligence", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intelligence",
+				"level" : "basic"
+			}
 		],
-		"spellbook" :
-		[
-		       "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Eldrick",
 			"biography" : "undetermined",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Intelligence}\r\n\r\nReceives a 5% per level bonus to Intelligence skill.",
 				"tooltip" : "Secondary Skill Bonus: Intelligence",
 				"name" : "Intelligence"

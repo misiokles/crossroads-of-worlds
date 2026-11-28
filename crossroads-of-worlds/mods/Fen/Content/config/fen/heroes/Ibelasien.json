@@ -1,34 +1,48 @@
 {
-	"ibelasien" :
-	{
+	"ibelasien" : {
 		"class" : "feChaplain",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fen/heroes/ibelasien/spec-small.bmp",
 			"specialtyLarge" : "fen/heroes/ibelasien/spec-large.bmp",
 			"large" : "fen/heroes/ibelasien/portrait-large.bmp",
 			"small" : "fen/heroes/ibelasien/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "felv1", "min" : 9, "max" : 15 },
-			{ "creature" : "felv2", "min" :  6, "max" :  9 },
-			{ "creature" : "felv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "felv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "felv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "felv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"spellbook": [ "stoneSkin" ],
-		"skills":
-		[
-			{ "skill" : "wisdom", "level": "basic" },
-			{ "skill" : "firstAid", "level": "basic" }
+		"spellbook" : [
+			"stoneSkin"
 		],
-		"texts" :
-		{
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "firstAid",
+				"level" : "basic"
+			}
+		],
+		"texts" : {
 			"name" : "Ibelasien",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{First Aid}\r\n\r\nReceives a 5% per level bonus to First Aid skill.",
 				"tooltip" : "Secondary Skill Bonus: First Aid",
 				"name" : "First Aid"
@@ -48,6 +62,3 @@
 		}
 	}
 }
-
-
-

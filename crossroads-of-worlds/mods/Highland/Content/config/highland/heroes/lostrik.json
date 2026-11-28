@@ -1,32 +1,44 @@
 {
-	"lostrik" :
-	{
+	"lostrik" : {
 		"class" : "hiClansman",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "highland/heroes/lostrik/spec-small.bmp",
 			"specialtyLarge" : "highland/heroes/lostrik/spec-large.bmp",
 			"large" : "highland/heroes/lostrik/portrait-large.bmp",
 			"small" : "highland/heroes/lostrik/portrait-small.bmp"
 		},
-         "army" :
-		[
-			{ "creature" : "hilv1", "min" : 9, "max" : 15 },
-			{ "creature" : "hilv2", "min" :  6, "max" :  9 },
-			{ "creature" : "hilv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "hilv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "hilv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "hilv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "leadership", "level": "basic" },
-			{ "skill" : "offence", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Lostrik",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Offence}\r\n\r\nReceives a 5% per level bonus to Offence skill.",
 				"tooltip" : "Secondary Skill Bonus: Offence",
 				"name" : "Offence"

@@ -2,23 +2,36 @@
 	"core:warMachineFactory" : {
 		"types" : {
 			"mlitaryShop" : {
-//                "object1" : {              
+				//                "object1" : {
 				"name" : "Mlitary Shop",
-				"creatures" : [[ "itBoltCannon" ]],
+				"creatures" : [
+					[
+						"itBoltCannon"
+					]
+				],
 				"templates" : {
 					"base" : {
 						"animation" : "imperium/creatures/dwellings/mlitaryShop.def",
-                        "visitableFrom" : [ "+++", "+++", "+++" ], 
-						"mask" : [ "VVVV", "VBBV", "BBBB", "VBAB" ]
+						"visitableFrom" : [
+							"+++",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"BBBB",
+							"VBAB"
+						]
 					}
 				},
-					"rmg" : {
-						"zoneLimit"    : 5,
-						"value"        : 496,
-						"rarity"    : 96
-					}
-//				}
+				"rmg" : {
+					"zoneLimit" : 5,
+					"value" : 496,
+					"rarity" : 96
+				}
+				//				}
 			}
-		}		
+		}
 	}
 }

@@ -2,23 +2,36 @@
 	"core:warMachineFactory" : {
 		"types" : {
 			"warFactory" : {
-//                "object1" : {              
+				//                "object1" : {
 				"name" : "War Factory",
-				"creatures" : [[ "unBoltCannon" ]],
+				"creatures" : [
+					[
+						"unBoltCannon"
+					]
+				],
 				"templates" : {
 					"base" : {
 						"animation" : "underworld/creatures/dwellings/factory.def",
-                        "visitableFrom" : [ "+++", "+++", "+++" ], 
-						"mask" : [ "VVVV", "VBBV", "BBBB", "VBAB" ]
+						"visitableFrom" : [
+							"+++",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"BBBB",
+							"VBAB"
+						]
 					}
 				},
-					"rmg" : {
-						"zoneLimit"    : 5,
-						"value"        : 497,
-						"rarity"    : 97
-					}
-//				}
+				"rmg" : {
+					"zoneLimit" : 5,
+					"value" : 497,
+					"rarity" : 97
+				}
+				//				}
 			}
-		}		
+		}
 	}
 }

@@ -1,25 +1,35 @@
 {
-	"rogar" :
-	{
+	"rogar" : {
 		"class" : "unPrelate",
 		"female" : true,
-		"spellbook": [ "resurrection" ],
-		"images" :
-		{
+		"spellbook" : [
+			"resurrection"
+		],
+		"images" : {
 			"specialtySmall" : "underworld/heroes/rogar/spec-small.bmp",
 			"specialtyLarge" : "underworld/heroes/rogar/spec-large.bmp",
 			"large" : "underworld/heroes/rogar/portrait-large.bmp",
 			"small" : "underworld/heroes/rogar/portrait-small.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "unSpearman", "min" : 10, "max" : 15 },
-			{ "creature" : "unCrossbowman", "min" :  6, "max" :  9 },
-			{ "creature" : "unScorpohand1", "min" :  4, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "unSpearman",
+				"min" : 10,
+				"max" : 15
+			},
+			{
+				"creature" : "unCrossbowman",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "unScorpohand1",
+				"min" : 4,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -27,14 +37,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Rogar",
 			"biography" : "",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "{Resurrection}\r\n\r\nCan cast Resurrection spell with increased effectiveness.",
 				"tooltip" : "Spell Bonus: Resurrection",
 				"name" : "Resurrection"
@@ -49,10 +57,6 @@
 					"val" : 3
 				}
 			}
-		}				
+		}
 	}
 }
-
-
-
-

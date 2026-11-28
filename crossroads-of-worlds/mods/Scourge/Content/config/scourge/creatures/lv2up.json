@@ -1,25 +1,23 @@
 {
-	"relv2up":
-	{
-		"name" :
-		{
+	"relv2up" : {
+		"name" : {
 			"plural" : "Marksmans",
 			"singular" : "Marksman"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 9,
-			 "min" : 9
+		"advMapAmount" : {
+			"max" : 9,
+			"min" : 9
 		},
 		"faction" : "scourge",
-		"upgrades": ["relv2up2"],
+		"upgrades" : [
+			"relv2up2"
+		],
 		"level" : 2,
 		"attack" : 6,
 		"defense" : 3,
-		"damage" :
-		{
-			 "min" : 2,
-			 "max" : 3
+		"damage" : {
+			"min" : 2,
+			"max" : 3
 		},
 		"growth" : 9,
 		"hitPoints" : 10,
@@ -27,29 +25,24 @@
 		"fightValue" : 243,
 		"aiValue" : 270,
 		"shots" : 24,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 150
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "scourge/creatures/battle/lv2up.def",
 			"map" : "scourge/creatures/map/lv2upmap.def",
 			"iconSmall" : "scourge/creatures/iconsSmall/lv2ups.bmp",
 			"iconLarge" : "scourge/creatures/iconsBig/lv2upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
-				"projectile": "PELFX.DEF",
+			"missile" : {
+				"projectile" : "PELFX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -57,38 +50,48 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "LCRSATTK.wav",
-			"defend": "LCRSDFND.wav",
-			"killed": "LCRSKILL.wav",
-			"move": "LCRSMOVE.wav",
-			"shoot": "LCRSSHOT.wav",
-			"wince": "LCRSWNCE.wav"
 		},
-		"abilities" :
-		{
-			
-		   "extraAttack" :
-			{
-				"type": "ADDITIONAL_ATTACK",
+		"sound" : {
+			"attack" : "LCRSATTK.wav",
+			"defend" : "LCRSDFND.wav",
+			"killed" : "LCRSKILL.wav",
+			"move" : "LCRSMOVE.wav",
+			"shoot" : "LCRSSHOT.wav",
+			"wince" : "LCRSWNCE.wav"
+		},
+		"abilities" : {
+			"extraAttack" : {
+				"type" : "ADDITIONAL_ATTACK",
 				"val" : 1,
-				"effectRange": "ONLY_DISTANCE_FIGHT"
+				"effectRange" : "ONLY_DISTANCE_FIGHT"
 			},
-		   "canShoot" :
-			{
+			"canShoot" : {
 				"type" : "SHOOTER"
-			 },
-		"castDisease" : 
-			{
+			},
+			"castDisease" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.disease",
 				"val" : 20,
-				"addInfo" : [0,2]
+				"addInfo" : [
+					0,
+					2
+				]
 			}
-		}	
+		}
 	}
 }

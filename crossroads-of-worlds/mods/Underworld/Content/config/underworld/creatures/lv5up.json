@@ -1,24 +1,20 @@
 {
-	"unEcclesiastes":
-	{
-		"name" :
-		{
+	"unEcclesiastes" : {
+		"name" : {
 			"plural" : "Ecclesiastess",
 			"singular" : "Ecclesiastes"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 12,
 			"min" : 8
 		},
 		"faction" : "underworld",
-                "level" : 5,
+		"level" : 5,
 		"attack" : 12,
 		"defense" : 10,
-		"damage" :
-		{
-			 "min" : 10,
-			 "max" : 12
+		"damage" : {
+			"min" : 10,
+			"max" : 12
 		},
 		"growth" : 3,
 		"hitPoints" : 30,
@@ -26,30 +22,24 @@
 		"shots" : 24,
 		"fightValue" : 1063,
 		"aiValue" : 1182,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 450
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "underworld/creatures/battle/lv5up.def",
 			"map" : "underworld/creatures/map/lv5upmap.def",
 			"iconSmall" : "underworld/creatures/iconsSmall/lv5ups.bmp",
 			"iconLarge" : "underworld/creatures/iconsBig/lv5upb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
-				 
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRZEAX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -57,51 +47,47 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
-         },
-		"abilities" :
-		{
-			
-		   "canShoot" :
-			{
+		},
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"earthImmunity" : 
-			{
+			"earthImmunity" : {
 				"type" : "SPELL_SCHOOL_IMMUNITY",
 				"subtype" : "earth"
 			},
-		       "castDisease" :
-			{
+			"castDisease" : {
 				"type" : "SPELL_AFTER_ATTACK",
-                "subtype" : "spell.disease",
-                "val" : 100,
-				"addInfo" : [1, 1]
+				"subtype" : "spell.disease",
+				"val" : 100,
+				"addInfo" : [
+					1,
+					1
+				]
 			}
-		}	
+		}
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
