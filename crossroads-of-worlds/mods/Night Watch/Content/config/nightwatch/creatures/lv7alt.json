@@ -33,8 +33,11 @@
 		},
 		"abilities" : {
 			"fear" : {
-				"type" : "FEAR"
-			},
+				"type" : "FEARFUL",
+				"val" : 10,
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
 			"flies" :
 			{
 				"type" : "FLYING",
@@ -56,14 +59,12 @@
 				"val" : 20
 			},
 			"deathStare" : 
-			{
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
-				"val" : 20
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 20, "addInfo": {"situation": "melee"}},
 			"fearless" :
                  {
-				"type" : "FEARLESS",
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0
 			},
 			"descreaseMorale" :
 			{

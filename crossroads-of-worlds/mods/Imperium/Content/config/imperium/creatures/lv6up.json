@@ -75,16 +75,9 @@
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
 			"deathStare" : 
-			{ 
-				"subtype" : "deathStareGorgon", 
-				"type" : "DEATH_STARE", 
-				"val" : 15 
-			},
+			{"subtype": "deathStare", "type": "COMBAT_EVENT_TRIGGER", "val": 15, "addInfo": {"situation": "melee"}},
 			"fireShield" :
-			{
-				"type" : "FIRE_SHIELD",
-				"val" : 10
-			}
+			{"type": "COMBAT_EVENT_TRIGGER", "val": 10, "subtype": "fireShield", "addInfo": {}}
 		}	
 	}
 }

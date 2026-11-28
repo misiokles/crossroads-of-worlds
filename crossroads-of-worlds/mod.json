@@ -13,6 +13,12 @@
 	},
 	"changelog" :
 	{
+		"1.0.9" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Enchanted, Fire Shield, Death Stare to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fear and Fearless to FEARFUL (10% fear aura and AT_MOST 0 immunity).",
+			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER, TEAM_PROPAGATOR -> TEAM."
+		],
 		"1.0.0"   : [ "Initial release" ],
 		"1.0.1"   : [ "Update to 1.4 format" ],
 		"1.0.2"   : [ "Small graphical fixes", "Small changes in Imperium's creature abilities" ],
@@ -21,8 +27,7 @@
 		"1.0.5"   : [ "Better submods compatibility system" ],
 		"1.0.6"   : [ "Fix Grails not to produce gold" ],
 		"1.0.7"   : [ "Update to vcmi-1.6 format" ],
-		"1.0.8"   : [ "Bug fixes" ],
-		"1.0.9"   : [ "Graphical fixes for heavy crossbows" ]
+		"1.0.8"   : [ "Bug fixes" ]
 	},
 	"chinese": {
 		"name": "世界汇合点",

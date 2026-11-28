@@ -70,11 +70,7 @@
 				
 			},
             "enchanted" : 
-			{
-				"type" : "ENCHANTED",
-				"subtype" : "spell.bloodlust",
-				"val" : 1
-			}
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 1, "addInfo": {"spell": "spell.bloodlust", "massive": false}}
 		}
 	}
 }

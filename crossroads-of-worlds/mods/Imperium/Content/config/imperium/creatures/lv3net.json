@@ -59,7 +59,7 @@
 				"type" : "VISIONS",
 				"subtype" : "visionsMonsters",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "HERO"
 			},
 			"visionsHeroes" :
@@ -67,7 +67,7 @@
 				"type" : "VISIONS",
 				"subtype" : "visionsHeroes",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "HERO"				
 			},
 			"visionsTowns" :
@@ -75,7 +75,7 @@
 				"type" : "VISIONS",
 				"subtype" : "visionsTowns",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX",
+				"valueType" : "AT_LEAST",
 				"propagator" : "HERO"				
 			},
 			"immuneToFire" :

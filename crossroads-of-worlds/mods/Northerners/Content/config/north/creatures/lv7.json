@@ -1,7 +1,7 @@
 {
 	"ntlv7" : {
 		"abilities" : {
-			"morale" : { 	"type" : "MORALE", "val" : 1, "valueType" : "INDEPENDENT_MAX" },
+			"morale" : { 	"type" : "MORALE", "val" : 1, "valueType" : "AT_LEAST" },
 			"infernoVulnerablity" :
 			{
 				"type" : "MORE_DAMAGE_FROM_SPELL",

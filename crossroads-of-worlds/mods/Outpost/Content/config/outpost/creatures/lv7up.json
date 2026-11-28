@@ -69,8 +69,9 @@
                         },
 		       "fearless" :
 			{
-				"type" : "FEARLESS"
-			},
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0},
 
 			"noRetaliation" : 
 			{
@@ -78,8 +79,11 @@
 			},
 			"fear" :
 			{
-				"type" : "FEAR"
-			}
+				"type" : "FEARFUL",
+				"val" : 10,
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]}
 		}
 	}
 }

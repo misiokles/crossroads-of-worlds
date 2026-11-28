@@ -52,8 +52,9 @@
 			},
 			"fearless" :
 			{
-				"type" : "FEARLESS"
-			},
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0},
 		      "immunity" :
                        {
                "type" : "SPELL_DAMAGE_REDUCTION",
