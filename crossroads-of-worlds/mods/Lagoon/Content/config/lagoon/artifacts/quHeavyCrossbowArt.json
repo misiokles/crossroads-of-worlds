@@ -14,6 +14,7 @@
 		},
 		"graphics" : {
 			"image" : "lagoon/creatures/iconsSmall/artifacts/cross.bmp",
+			"scenarioBonus" : "lagoon/creatures/iconsSmall/artifacts/cross.bmp",
 			"map" : "lagoon/creatures/map/artifacts/avcnbksm.def"
 		}
 	}

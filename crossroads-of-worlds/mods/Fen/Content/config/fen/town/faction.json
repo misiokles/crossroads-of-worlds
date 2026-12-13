@@ -1,7 +1,7 @@
 {
 	"fen" : {
 		"name" : "Fen",
-		"nativeTerrain" : "swamp",
+		"nativeTerrain" : [ "swamp" ],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

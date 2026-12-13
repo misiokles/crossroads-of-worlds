@@ -2,7 +2,7 @@
 	"underworld" : {
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
-		"nativeTerrain" : "subterra",
+		"nativeTerrain" : ["subterra"],
 		"name" : "Underworld",
 		"creatureBackground" : {
 			"120px" : "underworld/creature-bg-120px.bmp",

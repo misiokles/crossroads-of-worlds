@@ -1,5 +1,6 @@
 {
 	"felv4" : {
+		"advMapAmount" : {"min": 8, "max": 16},
 		"name" : {
 			"plural" : "Triarius",
 			"singular" : "Triarius"

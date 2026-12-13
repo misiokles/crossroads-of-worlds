@@ -1,5 +1,6 @@
 {
 	"hiHeavyCrossbow" : {
+		"sound" : {"killed": "BALLKILL.wav", "shoot": "BALLSHOT.wav", "wince": "BALLWNCE.wav"},
 		"name" : {
 			"plural" : "Heavy Crossbow",
 			"singular" : "Heavy Crossbow"

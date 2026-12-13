@@ -2164,8 +2164,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED", //enchanted czy enchaner? sprawdzić na czarodziejach
-					"subtype" : "spell.slayer"
+					//enchanted czy enchaner? sprawdzić na czarodziejach
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:slayer"}
 				},
 				"values" : [
 					0,
@@ -2309,8 +2311,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.slayer"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:slayer"}
 				},
 				"values" : [
 					0,
@@ -2471,7 +2474,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DESTRUCTION"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "destruction",
+					"addInfo" : {"killBy": "count", "amount": 1}
 				},
 				"values" : [
 					1,
@@ -2632,7 +2637,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DESTRUCTION"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "destruction",
+					"addInfo" : {"killBy": "count", "amount": 1}
 				},
 				"values" : [
 					1,

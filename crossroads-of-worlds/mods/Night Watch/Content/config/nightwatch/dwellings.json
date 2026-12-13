@@ -144,7 +144,7 @@
 						"animation" : "nightwatch/creatures/dwellings/dwelling-8.def",
 						"mask" : [
 							"VVVV",
-							"VBBB",
+							"VVBB",
 							"VVAV"
 						]
 					}

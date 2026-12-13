@@ -1,7 +1,7 @@
 {
 	"north" : {
 		"name" : "Northerners",
-		"nativeTerrain" : "snow",
+		"nativeTerrain" : [ "snow" ],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

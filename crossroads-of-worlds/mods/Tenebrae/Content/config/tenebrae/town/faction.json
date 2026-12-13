@@ -1,7 +1,7 @@
 {
 	"tenebrae" : {
 		"name" : "Tenebrae",
-		"nativeTerrain" : "highlands",
+		"nativeTerrain" : [ "highlands" ],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

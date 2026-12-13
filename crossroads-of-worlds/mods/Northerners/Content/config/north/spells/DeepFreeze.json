@@ -20,15 +20,14 @@
 		},
 
 		"flags" : {
-			"damage" : true,
-			"offensive" : true,
+
 			"negative" : true
 		},
 		"targetCondition" : {
 			"allOf" : {},
 			"anyOf" : {},
 			"noneOf" : {
-				"core:bonus.DIRECT_DAMAGE_IMMUNITY" : "normal"
+
 			}
 		},
 
@@ -53,7 +52,6 @@
 
 		"levels" : {
 			"base" : {
-				"aiValue" : 15,
 				"range" : "0",
 				"targetModifier" : {
 					"smart" : true
@@ -65,12 +63,17 @@
 				"cost" : 25,
 				"power" : 90,
 
-				"effects" : {
-					"melee" : {
-						"subtype" : "damageTypeAll",
-						"type" : "GENERAL_DAMAGE_REDUCTION",
-						"val" : -33,
-						"duration" : "STACK_GETS_TURN"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"subtype" : "damageTypeAll",
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : -33,
+								"duration" : "STACK_GETS_TURN"
+							}
+						}
 					}
 				}
 			},
@@ -80,12 +83,17 @@
 				"cost" : 20,
 				"power" : 75,
 
-				"effects" : {
-					"melee" : {
-						"subtype" : "damageTypeAll",
-						"type" : "GENERAL_DAMAGE_REDUCTION",
-						"val" : -33,
-						"duration" : "STACK_GETS_TURN"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"subtype" : "damageTypeAll",
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : -33,
+								"duration" : "STACK_GETS_TURN"
+							}
+						}
 					}
 				}
 			},
@@ -95,12 +103,17 @@
 				"cost" : 20,
 				"power" : 150,
 
-				"effects" : {
-					"melee" : {
-						"subtype" : "damageTypeAll",
-						"type" : "GENERAL_DAMAGE_REDUCTION",
-						"val" : -67,
-						"duration" : "STACK_GETS_TURN"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"subtype" : "damageTypeAll",
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : -67,
+								"duration" : "STACK_GETS_TURN"
+							}
+						}
 					}
 				}
 			},
@@ -110,12 +123,17 @@
 				"cost" : 20,
 				"power" : 300,
 
-				"effects" : {
-					"melee" : {
-						"subtype" : "damageTypeAll",
-						"type" : "GENERAL_DAMAGE_REDUCTION",
-						"val" : -100,
-						"duration" : "STACK_GETS_TURN"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"subtype" : "damageTypeAll",
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"val" : -100,
+								"duration" : "STACK_GETS_TURN"
+							}
+						}
 					}
 				}
 			}

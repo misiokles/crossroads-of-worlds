@@ -12,7 +12,7 @@
 					"default" : {
 						"animation" : "fen/creatures/dwellings/dw1.def",
 						"mask" : [
-							"VBV",
+							"VVV",
 							"VBB",
 							"VBA"
 						]
@@ -30,7 +30,7 @@
 					"default" : {
 						"animation" : "fen/creatures/dwellings/dw2.def",
 						"mask" : [
-							"VBV",
+							"VVV",
 							"VBB",
 							"VBA"
 						]
@@ -48,7 +48,7 @@
 					"default" : {
 						"animation" : "fen/creatures/dwellings/dw3.def",
 						"mask" : [
-							"VBV",
+							"VVV",
 							"VBB",
 							"VBA"
 						]

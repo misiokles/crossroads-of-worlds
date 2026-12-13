@@ -14,6 +14,7 @@
 		},
 		"graphics" : {
 			"image" : "nightwatch/creatures/iconsSmall/artifacts/cross.bmp",
+			"scenarioBonus" : "nightwatch/creatures/iconsSmall/artifacts/cross.bmp",
 			"map" : "nightwatch/creatures/map/artifacts/avcnbksm.def"
 		}
 	}

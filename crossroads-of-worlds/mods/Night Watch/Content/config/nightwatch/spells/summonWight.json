@@ -37,7 +37,6 @@
 				"description" : "{Summon Wight}\r\n\r\nAllows you to summon Wights. Once cast, any other creature can be summoned.",
 				"range" : "X",
 				"cost" : 15,
-				"aiValue" : 10,
 				"targetModifier" : {
 					"smart" : true
 				},

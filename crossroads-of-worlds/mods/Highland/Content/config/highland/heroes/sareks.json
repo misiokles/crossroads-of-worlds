@@ -48,7 +48,8 @@
 			"lightningBolt"
 		],
 		"specialty" : {
-			"creature" : "hiHeavyCrossbow"
+			"creature" : "hiHeavyCrossbow",
+			"creatureLevel" : 5
 		}
 	}
 }

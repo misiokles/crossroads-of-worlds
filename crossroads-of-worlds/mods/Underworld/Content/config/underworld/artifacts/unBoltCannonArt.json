@@ -14,6 +14,7 @@
 		},
 		"graphics" : {
 			"image" : "underworld/creatures/iconsSmall/artifacts/cross.bmp",
+			"scenarioBonus" : "underworld/creatures/iconsSmall/artifacts/cross.bmp",
 			"map" : "underworld/creatures/map/artifacts/avcnbksm.def"
 		}
 	}

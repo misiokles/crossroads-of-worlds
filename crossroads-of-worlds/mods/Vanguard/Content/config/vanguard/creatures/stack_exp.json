@@ -1956,9 +1956,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.slayer",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:slayer"}
 				},
 				"values" : [
 					0,
@@ -2085,9 +2085,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.slayer",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:slayer"}
 				},
 				"values" : [
 					0,
@@ -2248,8 +2248,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DEATH_STARE",
-					"subtype" : "deathStareGorgon"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {"situation": "melee"}
 				},
 				"values" : [
 					0,
@@ -2393,8 +2394,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "DEATH_STARE",
-					"subtype" : "deathStareGorgon"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {"situation": "melee"}
 				},
 				"values" : [
 					0,

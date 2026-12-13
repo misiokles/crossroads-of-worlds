@@ -1,5 +1,6 @@
 {
 	"salv0" : {
+		"cost" : {},
 		"name" : {
 			"plural" : "Knights",
 			"singular" : "Knight"

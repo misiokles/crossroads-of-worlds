@@ -1,7 +1,7 @@
 {
 	"lagoon" : {
 		"name" : "Lagoon",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : [ "grass" ],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

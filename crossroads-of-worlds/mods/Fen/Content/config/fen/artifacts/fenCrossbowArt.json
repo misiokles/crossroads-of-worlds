@@ -14,6 +14,7 @@
 		},
 		"graphics" : {
 			"image" : "fen/creatures/iconsSmall/artifacts/cross.bmp",
+			"scenarioBonus" : "fen/creatures/iconsSmall/artifacts/cross.bmp",
 			"map" : "fen/creatures/map/artifacts/avcnbksm.def"
 		}
 	}

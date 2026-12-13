@@ -1,5 +1,6 @@
 {
 	"fenCrossbow" : {
+		"sound" : {"killed": "BALLKILL.wav", "shoot": "BALLSHOT.wav", "wince": "BALLWNCE.wav"},
 		"name" : {
 			"plural" : "Crossbow",
 			"singular" : "Crossbow"

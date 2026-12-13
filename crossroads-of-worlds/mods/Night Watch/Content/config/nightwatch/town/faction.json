@@ -1,7 +1,7 @@
 {
 	"nightwatch" : {
 		"name" : "Night Watch",
-		"nativeTerrain" : "dirt",
+		"nativeTerrain" : [ "dirt" ],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

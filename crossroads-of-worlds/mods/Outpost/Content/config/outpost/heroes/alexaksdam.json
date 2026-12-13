@@ -50,7 +50,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"prayer" : {
-					"addInfo" : 0,
+					"addInfo" : [],
 					"subtype" : "spell.prayer",
 					"type" : "SPECIAL_PECULIAR_ENCHANT"
 				}

@@ -1029,8 +1029,9 @@
 			},
 			{
 				"bonus" : {
-					"subtype" : "deathStareGorgon",
-					"type" : "DEATH_STARE"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {"situation": "melee"}
 				},
 				"values" : [
 					1,
@@ -1180,8 +1181,9 @@
 			},
 			{
 				"bonus" : {
-					"subtype" : "deathStareGorgon",
-					"type" : "DEATH_STARE"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {"situation": "melee"}
 				},
 				"values" : [
 					1,
@@ -2021,9 +2023,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.prayer",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:prayer"}
 				},
 				"values" : [
 					0,
@@ -2150,9 +2152,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.prayer",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:prayer"}
 				},
 				"values" : [
 					0,
@@ -2169,9 +2171,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.bless",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:bless"}
 				},
 				"values" : [
 					0,

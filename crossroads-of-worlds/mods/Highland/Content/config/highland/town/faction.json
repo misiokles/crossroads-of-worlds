@@ -1,7 +1,7 @@
 {
 	"highland" : {
 		"name" : "Highland",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : [ "grass" ],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

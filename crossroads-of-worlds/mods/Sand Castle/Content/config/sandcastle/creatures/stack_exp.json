@@ -2066,9 +2066,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.slayer",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:slayer"}
 				},
 				"values" : [
 					0,
@@ -2195,9 +2195,9 @@
 			},
 			{
 				"bonus" : {
-					"type" : "ENCHANTED",
-					"subtype" : "spell.slayer",
-					"addInfo" : 3
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"addInfo" : {"spell": "core:slayer"}
 				},
 				"values" : [
 					0,
@@ -2309,19 +2309,20 @@
 			},
 			{
 				"bonus" : {
-					"type" : "SLAYER"
+					"type" : "SLAYER",
+					"addInfo" : 3
 				},
 				"values" : [
-					10,
-					20,
-					30,
-					40,
-					50,
-					60,
-					70,
-					80,
-					90,
-					100
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8
 				]
 			},
 			{
@@ -3069,19 +3070,20 @@
 			},
 			{
 				"bonus" : {
-					"type" : "SLAYER"
+					"type" : "SLAYER",
+					"addInfo" : 3
 				},
 				"values" : [
-					10,
-					20,
-					30,
-					40,
-					50,
-					60,
-					70,
-					80,
-					90,
-					100
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8,
+					8
 				]
 			},
 			{

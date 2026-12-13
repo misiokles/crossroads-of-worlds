@@ -14,6 +14,7 @@
 		},
 		"graphics" : {
 			"image" : "north/creatures/iconsSmall/artifacts/bow",
+			"scenarioBonus" : "north/creatures/iconsSmall/artifacts/bow",
 			"map" : "north/creatures/map/artifacts/null"
 		}
 	}

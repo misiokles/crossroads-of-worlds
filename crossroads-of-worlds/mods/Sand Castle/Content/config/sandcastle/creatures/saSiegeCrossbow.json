@@ -1,5 +1,6 @@
 {
 	"saSiegeCrossbow" : {
+		"sound" : {"killed": "BALLKILL.wav", "shoot": "BALLSHOT.wav", "wince": "BALLWNCE.wav"},
 		"name" : {
 			"plural" : "Siege Crossbow",
 			"singular" : "Siege Crossbow"

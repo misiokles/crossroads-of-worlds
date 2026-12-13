@@ -49,7 +49,8 @@
 			"lightningBolt"
 		],
 		"specialty" : {
-			"creature" : "unBoltCannon"
+			"creature" : "unBoltCannon",
+			"creatureLevel" : 5
 		}
 	}
 }

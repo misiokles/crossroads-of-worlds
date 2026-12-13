@@ -1,5 +1,7 @@
 {
 	"ntSnowyTent" : {
+		"sound" : {"killed": "FAIDKILL.wav", "wince": "FAIDWNCE.wav"},
+		"damage" : {"min": 0, "max": 0},
 		"name" : {
 			"plural" : "Snowy First Aid Tent",
 			"singular" : "Snowy First Aid Tent"

@@ -1,7 +1,7 @@
 {
 	"sandcastle" : {
 		"name" : "Sand Castle",
-		"nativeTerrain" : "sand",
+		"nativeTerrain" : [ "sand" ],
 		"alignment" : "neutral",
 		"creatureBackground" : {
 			"120px" : "sandcastle/creature-bg-120px.bmp",
