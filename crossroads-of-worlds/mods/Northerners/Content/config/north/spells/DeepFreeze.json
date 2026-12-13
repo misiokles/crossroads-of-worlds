@@ -20,15 +20,12 @@
 		},
 
 		"flags" : {
-
 			"negative" : true
 		},
 		"targetCondition" : {
 			"allOf" : {},
 			"anyOf" : {},
-			"noneOf" : {
-
-			}
+			"noneOf" : {}
 		},
 
 		"graphics" : {

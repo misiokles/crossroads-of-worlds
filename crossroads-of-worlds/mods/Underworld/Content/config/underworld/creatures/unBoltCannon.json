@@ -1,6 +1,10 @@
 {
 	"unBoltCannon" : {
-		"sound" : {"killed": "BALLKILL.wav", "shoot": "BALLSHOT.wav", "wince": "BALLWNCE.wav"},
+		"sound" : {
+			"killed" : "BALLKILL.wav",
+			"shoot" : "BALLSHOT.wav",
+			"wince" : "BALLWNCE.wav"
+		},
 		"name" : {
 			"plural" : "Bolt Cannon",
 			"singular" : "Bolt Cannon"

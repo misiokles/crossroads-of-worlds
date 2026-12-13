@@ -1,6 +1,9 @@
 {
 	"nwlv4" : {
-		"advMapAmount" : {"min": 8, "max": 16},
+		"advMapAmount" : {
+			"min" : 8,
+			"max" : 16
+		},
 		"name" : {
 			"plural" : "Dark Crusaders",
 			"singular" : "Dark Crusader"

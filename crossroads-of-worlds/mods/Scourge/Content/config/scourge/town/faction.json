@@ -1,7 +1,9 @@
 {
 	"scourge" : {
 		"name" : "Scourge",
-		"nativeTerrain" : [ "lava" ],
+		"nativeTerrain" : [
+			"lava"
+		],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {

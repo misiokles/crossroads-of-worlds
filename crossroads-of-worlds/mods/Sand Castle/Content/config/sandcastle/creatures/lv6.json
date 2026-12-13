@@ -4,7 +4,10 @@
 			"plural" : "Cavaliers",
 			"singular" : "Cavalier"
 		},
-		"advMapAmount" : { "min" : 3, "max" : 10 },
+		"advMapAmount" : {
+			"min" : 3,
+			"max" : 10
+		},
 		"faction" : "sandcastle",
 		"upgrades" : [
 			"salv6up"

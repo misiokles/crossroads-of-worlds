@@ -1954,7 +1954,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "summonGuardians",
-					"addInfo" : {"creature": "core:monk"}
+					"addInfo" : {
+						"creature" : "core:monk"
+					}
 				},
 				"values" : [
 					5,
@@ -1973,7 +1975,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "summonGuardians",
-					"addInfo" : {"creature": "core:zealot"}
+					"addInfo" : {
+						"creature" : "core:zealot"
+					}
 				},
 				"values" : [
 					0,
@@ -2263,7 +2267,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : {"spell": "core:slayer"}
+					"addInfo" : {
+						"spell" : "core:slayer"
+					}
 				},
 				"values" : [
 					0,
@@ -2409,7 +2415,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : {"spell": "core:slayer"}
+					"addInfo" : {
+						"spell" : "core:slayer"
+					}
 				},
 				"values" : [
 					0,
@@ -2555,7 +2563,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : {"spell": "core:slayer"}
+					"addInfo" : {
+						"spell" : "core:slayer"
+					}
 				},
 				"values" : [
 					0,
@@ -2701,7 +2711,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : {"spell": "core:slayer"}
+					"addInfo" : {
+						"spell" : "core:slayer"
+					}
 				},
 				"values" : [
 					0,

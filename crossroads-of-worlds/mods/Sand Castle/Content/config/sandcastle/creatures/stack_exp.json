@@ -2068,7 +2068,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : {"spell": "core:slayer"}
+					"addInfo" : {
+						"spell" : "core:slayer"
+					}
 				},
 				"values" : [
 					0,
@@ -2197,7 +2199,9 @@
 				"bonus" : {
 					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
-					"addInfo" : {"spell": "core:slayer"}
+					"addInfo" : {
+						"spell" : "core:slayer"
+					}
 				},
 				"values" : [
 					0,

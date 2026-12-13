@@ -1,6 +1,10 @@
 {
 	"reBoltCannon" : {
-		"sound" : {"killed": "BALLKILL.wav", "shoot": "BALLSHOT.wav", "wince": "BALLWNCE.wav"},
+		"sound" : {
+			"killed" : "BALLKILL.wav",
+			"shoot" : "BALLSHOT.wav",
+			"wince" : "BALLWNCE.wav"
+		},
 		"name" : {
 			"plural" : "Plague crossbow",
 			"singular" : "Plague crossbow"

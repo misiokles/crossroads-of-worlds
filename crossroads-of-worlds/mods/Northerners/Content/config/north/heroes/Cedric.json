@@ -53,10 +53,22 @@
 			},
 			"bonuses" : {
 				"ntRoyalKnightntIcetKnight" : {
-					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.ntlv6up", "includeUpgrades" : false } ]
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ntlv6up",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"ntGoldenKnightntIcetKnight" : {
-					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.ntlv6up2", "includeUpgrades" : false } ]
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.ntlv6up2",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}

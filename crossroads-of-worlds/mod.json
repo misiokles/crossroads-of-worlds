@@ -11,7 +11,15 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.0.10" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy spell specialties.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Updated legacy spell effect definitions.", "Corrected adventure map object masks."],
+		"1.0.10" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Updated legacy spell specialties.",
+			"Migrated spell specialty scaling.",
+			"Updated native terrain configuration.",
+			"Updated legacy spell effect definitions.",
+			"Corrected adventure map object masks."
+		],
 		"1.0.9" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Enchanted, Fire Shield, Death Stare to COMBAT_EVENT_TRIGGER definitions.",

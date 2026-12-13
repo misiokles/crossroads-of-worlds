@@ -1,7 +1,9 @@
 {
 	"vanguard" : {
 		"name" : "Vanguard",
-		"nativeTerrain" : [ "wasteland" ],
+		"nativeTerrain" : [
+			"wasteland"
+		],
 		"alignment" : "neutral",
 		"boat" : "boatCastle",
 		"creatureBackground" : {
